@@ -541,13 +541,13 @@ opis: "Opis klipa stiže uskoro.*"
 }, {
 id: 3,
 naslov: "Tonska proba",
-mamac: "Mikrofon je bio uključen.",
+mamac: "Mikrofon je ostao živ.",
 trajanje: "9:02",
 opis: "Opis klipa stiže uskoro.*"
 }, {
 id: 4,
 naslov: "Iza zvučnika",
-mamac: "Mislili su da se ne vidi.",
+mamac: "Mislili su da je mrak.",
 trajanje: "2:48",
 opis: "Opis klipa stiže uskoro.*"
 }, {
@@ -583,19 +583,19 @@ opis: "Opis klipa stiže uskoro.*"
 }, {
 id: 10,
 naslov: "Prvi red",
-mamac: "Ono što nismo smeli da objavimo.",
+mamac: "Nije za javnost.",
 trajanje: "4:10",
 opis: "Opis klipa stiže uskoro.*"
 }, {
 id: 11,
 naslov: "Posle seta",
-mamac: "Gde odu kad siđu sa bine.",
+mamac: "Gde idu kad siđu.",
 trajanje: "6:02",
 opis: "Opis klipa stiže uskoro.*"
 }, {
 id: 12,
 naslov: "Arsenal u 5",
-mamac: "Ko je ostao do svitanja.",
+mamac: "Ko je ostao do kraja.",
 trajanje: "8:31",
 opis: "Opis klipa stiže uskoro.*"
 } ],
@@ -829,5 +829,5 @@ prviNaVrhu: null
 },
 galerijaDemo: true,
 galerija: [ [ "img/galerija/g01.jpg", "Surreal x Fox" ], [ "img/galerija/g02.jpg", "Surreal x Fox" ], [ "img/galerija/g03.jpg", "Surreal x Fox" ], [ "img/galerija/g04.jpg", "Surreal x Fox" ], [ "img/galerija/g05.jpg", "Surreal x Fox" ], [ "img/galerija/g06.jpg", "Surreal x Fox" ], [ "img/galerija/g07.jpg", "Surreal x Fox" ], [ "img/galerija/g08.jpg", "Surreal x Fox" ], [ "img/galerija/g09.jpg", "Surreal x Fox" ], [ "img/galerija/g10.jpg", "Surreal x Fox" ], [ "img/galerija/g11.jpg", "Surreal x Fox" ], [ "img/galerija/g12.jpg", "Surreal x Fox" ], [ "img/galerija/g13.jpg", "Surreal x Fox" ], [ "img/galerija/g14.jpg", "Surreal x Fox" ], [ "img/galerija/g15.jpg", "Surreal x Fox" ], [ "img/galerija/g16.jpg", "Surreal x Fox" ], [ "img/galerija/g17.jpg", "Surreal x Fox" ], [ "img/galerija/g18.jpg", "Hard techno 2024" ], [ "img/galerija/g19.jpg", "Hard techno 2024" ], [ "img/galerija/g20.jpg", "Festival 2025" ], [ "img/galerija/g21.jpg", "Festival 2025" ], [ "img/galerija/g22.jpg", "Festival 2025" ], [ "img/galerija/g23.jpg", "Festival 2025" ], [ "img/galerija/g24.jpg", "Festival 2025" ], [ "img/galerija/g25.jpg", "Festival 2025" ], [ "img/galerija/g26.jpg", "Festival 2025" ] ],
-pitanja: [ [ "Kako da uđem na giveaway event?", "Zapratiš @lowlifepartylife i učestvuješ kad krene giveaway. Ako dobiješ, stiže ti poruka sa svim detaljima." ], [ "Smem li da dođem sam?", "Smeš. Niko odavde nije otišao sam, osim onih koji su došli u paru." ], [ "Hoću da nastupam ili pošaljem pesmu.", "Piši na contact@lowlife.rs*. Slušamo sve, odgovaramo na ono što nas pomeri." ], [ "Ima me u klipu, a ne želim da budem tu.", "Javi se na isti mejl i pošalji link. Skidamo ga." ] ]
+pitanja: [ [ "Kako da uđem na giveaway event?", "Zapratiš @lowlifepartylife i učestvuješ kad krene giveaway. Ako dobiješ, stiže ti poruka sa svim detaljima." ], [ "Smem li da dođem sam?", "Smeš. Niko odavde nije otišao sam, osim onih koji su došli u paru." ], [ "Hoću da nastupam ili pošaljem pesmu.", "Piši na contact@lowlife.rs. Slušamo sve, odgovaramo na ono što nas pomeri." ], [ "Ima me u klipu, a ne želim da budem tu.", "Javi se na isti mejl i pošalji link. Skidamo ga." ] ]
 };

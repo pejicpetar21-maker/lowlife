@@ -88,7 +88,7 @@ $$(".n-vise-wrap.otv").forEach(w => w.classList.remove("otv"));
 });
 
 function crtajHero() {
-$("#pocetak").innerHTML = `<div class="pozadina"><video class="hvid" muted loop playsinline autoplay preload="auto" poster="${IMG("img/hero-wide.jpg")}" aria-hidden="true"></video></div>\n    <div class="siroko u"><div class="fx"><span class="h-lok">Knežev arsenal, Kragujevac</span><h1 class="h-naslov">Lowlife</h1><p class="h-pod">Ozbiljna muzika. Neozbiljni ljudi. Label, žurke i festival iz Kragujevca.</p>\n    <div class="dugmad"><a class="dugme" href="${IG}" target="_blank" rel="noopener">Prati najave</a><a class="dugme sporedno" href="#festival">Festival 2027</a></div></div>\n    <aside class="h-sledece fx"><span class="mali zv">Sledeće</span><div><h3>Festival 2027</h3><p>Runda III · Knežev arsenal, Kragujevac<br>Datum i karte uskoro.</p></div><a class="dugme" href="#festival">Vidi festival</a></aside></div>`;
+$("#pocetak").innerHTML = `<div class="pozadina"><video class="hvid" muted loop playsinline autoplay preload="auto" poster="${IMG("img/hero-wide.jpg")}" aria-hidden="true"></video></div>\n    <div class="siroko u"><div class="fx"><span class="h-lok">Knežev arsenal, Kragujevac</span><h1 class="h-naslov">Lowlife</h1><p class="h-pod">Ozbiljna muzika, neozbiljna ekipa. Label, žurke i festival iz Kragujevca.</p>\n    <div class="dugmad"><a class="dugme" href="${IG}" target="_blank" rel="noopener">Prati najave</a><a class="dugme sporedno" href="#festival">Festival 2027</a></div></div>\n    <aside class="h-sledece fx"><span class="mali zv">Sledeće</span><div><h3>Festival 2027</h3><p>Runda III · Knežev arsenal, Kragujevac<br>Datum i karte uskoro.</p></div><a class="dugme" href="#festival">Vidi festival</a></aside></div>`;
 const v = $(".hvid");
 v.src = IMG(matchMedia("(max-aspect-ratio: 4/5)").matches ? "video/hero-film-tel.mp4" : "video/hero-film.mp4");
 v.muted = true;
@@ -97,15 +97,15 @@ v.play().catch(() => {});
 
 const izjava = `<h2 class="on2-izjava">Mi smo <em>Low Life.</em></h2>`;
 
-const onTekst = `<div class="on2-tekst"><p>Low Life je ekipa mladih ljudi iz Kragujevca pod jednim imenom. Pravimo muziku, žurke, festival i sadržaj za YouTube.</p><p>Počeli smo 2023. jednom Halloween žurkom za ortake. Ljudi su dolazili sve više, pa smo 2025. napravili prvi festival u Kneževom arsenalu. Na drugi je došlo mnogo više ljudi nego što smo očekivali. Sad spremamo treći.</p></div>`;
+const onTekst = `<div class="on2-tekst"><p>Low Life je ekipa iz Kragujevca. Muzika, žurke, festival i YouTube.</p><p>Počeli smo 2023. jednom Halloween žurkom za ortake. Ljudi su dolazili sve više, pa smo 2025. napravili prvi festival u Kneževom arsenalu. Na drugi je došlo mnogo više ljudi nego što smo očekivali. Sad spremamo treći.</p></div>`;
 
-const stubovi = `<div class="stubovi">${[ [ "#label", "Label", "Pravimo muziku sa artistima. Sve izlazi na YouTube kanalu Lowlife Label." ], [ "#zurke", "Žurke", "Odatle smo krenuli. Noći u Kragujevcu između dva festivala." ], [ "#festival", "Festival", "Dve noći u Kneževom arsenalu. Treće izdanje stiže 2027." ], [ "#giveaway", "Giveaway", "Žurke na koje ne može da se kupi karta. Sve se snima za YouTube." ] ].map(([h, n, t]) => `<a href="${h}" class="fx"><b>${n}</b><span>${t}</span></a>`).join("")}</div>`;
+const stubovi = `<div class="stubovi">${[ [ "#label", "Label", "Muzika sa artistima. Sve ide na YouTube kanal Lowlife Label." ], [ "#zurke", "Žurke", "Tu je počelo. Noći u Kragujevcu između dva festivala." ], [ "#festival", "Festival", "Dve noći u Kneževom arsenalu. Treća runda stiže 2027." ], [ "#giveaway", "Giveaway", "Žurke na koje ne može da se kupi karta. Sve se snima za YouTube." ] ].map(([h, n, t]) => `<a href="${h}" class="fx"><b>${n}</b><span>${t}</span></a>`).join("")}</div>`;
 
 const brojke = `<div class="brojke"><div><b>2023</b><span>prva žurka</span></div><div><b>10</b><span>žurki</span></div><div><b>2</b><span>festivala</span></div><div><b>50+</b><span>izvođača*</span></div></div>`;
 
 const film = (n, s, p, nat) => `<div class="film2" data-film><video src="${IMG(s)}" poster="${IMG(p)}" muted loop playsinline preload="none"></video><button class="zvuk" type="button" data-zvuk>Zvuk</button><div class="oz"><b>${nat}</b><span class="igraj"></span></div></div>`;
 
-const ONAMA = () => `<div class="omot"><div class="on2-a"><div class="fx"><span class="oznaka">O nama</span>${izjava}${onTekst}${brojke}</div><div class="filmovi fx">${film(1, "video/dan1.mp4", "img/dan1.jpg", "Aftermovie<br>dan 1")}${film(2, "video/dan2.mp4", "img/dan2.jpg", "Aftermovie<br>dan 2")}</div></div>${stubovi}</div>`;
+const ONAMA = () => `<div class="on-znak" aria-hidden="true">${znak()}</div><div class="omot"><div class="on2-a"><div class="fx"><span class="oznaka">O nama</span>${izjava}${onTekst}${brojke}</div><div class="filmovi fx">${film(1, "video/dan1.mp4", "img/dan1.jpg", "Aftermovie<br>dan 1")}${film(2, "video/dan2.mp4", "img/dan2.jpg", "Aftermovie<br>dan 2")}</div></div>${stubovi}</div>`;
 
 document.addEventListener("click", e => {
 const z = e.target.closest("[data-zvuk]");
@@ -146,7 +146,7 @@ return `<article style="--boja-omota:${boja}"><div class="omot-okvir"><img class
 
 const PROSLE = D.zurke.slice(1), PRVIH = 5;
 
-const ZURKE = () => `<div class="omot"><div class="glava fx"><div><span class="oznaka">Žurke · Kragujevac</span><h2 class="naslov">Low Life žurke</h2><p class="uvodni">Odatle smo krenuli. Ko nastupa, gde je i koliko je ulaz, prvo javljamo na Instagramu.</p></div><a class="dugme sporedno" href="${IG}" target="_blank" rel="noopener">Instagram</a></div>\n  <div class="z2" style="--n:${PRVIH}"><div class="z2-levo fx"><ul class="z2-lista">${PROSLE.map((z, i) => `<li${i >= PRVIH ? ' class="z2-skr" hidden' : ""}><button type="button" data-z="${i}" class="${i ? "" : "on"}"><span class="str" aria-hidden="true"></span><img class="z2-mini" src="${IMG(z.slika)}" alt="" loading="lazy"><span class="zn">${z.ime}</span><span class="mesto">${z.tekst}</span></button></li>`).join("")}</ul>\n  ${PROSLE.length > PRVIH ? `<button class="z2-jos" type="button" data-zjos aria-expanded="false">Vidi još <span>(${PROSLE.length - PRVIH})</span>${strel}</button>` : ""}</div>\n  <div class="z2-pregled fx" aria-hidden="true">${PROSLE.map((z, i) => `<img src="${IMG(z.slika)}" alt="" loading="lazy" class="${i ? "" : "on"}" data-zs="${i}">`).join("")}<div class="natpis"><b id="z2-ime">${PROSLE[0].ime}</b><span id="z2-dat">${PROSLE[0].datum}</span></div></div></div></div>`;
+const ZURKE = () => `<div class="omot"><div class="glava fx"><div><span class="oznaka">Žurke · Kragujevac</span><h2 class="naslov">Low Life žurke</h2><p class="uvodni">Tu smo krenuli. Line-up, lokacija i upad prvo idu na Instagram.</p></div><a class="dugme sporedno" href="${IG}" target="_blank" rel="noopener">Instagram</a></div>\n  <div class="z2" style="--n:${PRVIH}"><div class="z2-levo fx"><ul class="z2-lista">${PROSLE.map((z, i) => `<li${i >= PRVIH ? ' class="z2-skr" hidden' : ""}><button type="button" data-z="${i}" class="${i ? "" : "on"}"><span class="str" aria-hidden="true"></span><img class="z2-mini" src="${IMG(z.slika)}" alt="" loading="lazy"><span class="zn">${z.ime}</span><span class="mesto">${z.tekst}</span></button></li>`).join("")}</ul>\n  ${PROSLE.length > PRVIH ? `<button class="z2-jos" type="button" data-zjos aria-expanded="false">Vidi još <span>(${PROSLE.length - PRVIH})</span>${strel}</button>` : ""}</div>\n  <div class="z2-pregled fx" aria-hidden="true">${PROSLE.map((z, i) => `<img src="${IMG(z.slika)}" alt="" loading="lazy" class="${i ? "" : "on"}" data-zs="${i}">`).join("")}<div class="natpis"><b id="z2-ime">${PROSLE[0].ime}</b><span id="z2-dat">${PROSLE[0].datum}</span></div></div></div></div>`;
 
 const zPokazi = i => {
 $$("[data-zs]").forEach(x => x.classList.toggle("on", x.dataset.zs === i));
@@ -180,13 +180,13 @@ if (!otv && +$("[data-z].on")?.dataset.z >= PRVIH) zPokazi("0");
 
 const G = D.zurke[0];
 
-const vilaTekst = `<span class="oznaka">Giveaway · vila</span><h2 class="naslov">Karta se ne kupuje</h2><p class="uvodni">Povremeno pravimo žurku na koju jedini ulaz je giveaway. Poslednja je bila u vili: influenseri, artisti, mi i ljudi koji su osvojili giveaway. Sve je snimljeno i izlazi na YouTube.</p>`;
+const vilaTekst = `<span class="oznaka">Giveaway · vila</span><h2 class="naslov">Karta se ne kupuje</h2><p class="uvodni">Povremeno bacimo žurku na koju se ulazi samo preko giveaway-a. Poslednja je bila u vili: influenseri, artisti, mi i pobednici giveaway-a. Sve je snimljeno i izlazi na YouTube.</p>`;
 
 const koraci = `<ol class="vila-koraci"><li><span><b>Zaprati</b> @lowlifepartylife</span></li><li><span><b>Odradi zadatke</b> iz giveaway objave</span></li><li><span><b>Čekaj poruku.</b> Dobitnici dobijaju sve detalje</span></li></ol>`;
 
 const kutija = (s, alt = "", k = "") => `<figure class="kutija ${k}"><img src="${IMG(s)}" alt="${alt}" loading="lazy"></figure>`;
 
-const VILA = () => `<div class="omot vila-b"><div class="platno fx" style="--sl:url('${IMG("img/vila/platno.jpg")}')"><div class="play"><span class="yt"></span><b class="mali">Video iz vile · uskoro*</b></div><div class="red"><div style="max-width:620px">${vilaTekst}</div>${koraci}</div></div>\n  <div class="vila-foto fx">${[ 1, 2, 3, 4, 5, 6, 7, 8 ].map(i => kutija(`img/vila/v${i}.jpg`, "Giveaway žurka u vili")).join("")}</div></div>`;
+const VILA = () => `<div class="omot vila-b vila2"><div class="vila-glava"><div class="vila-tekst fx">${vilaTekst}${koraci}</div><div class="platno fx" style="--sl:url('${IMG("img/vila/platno.jpg")}')"><span class="vila-zn">Giveaway žurka u vili</span><div class="play"><span class="yt"></span><b>Video iz vile</b><span class="mali">Uskoro na YouTube*</span></div></div></div>\n  <div class="vila-foto fx">${[ 1, 2, 3, 4, 5, 6, 7, 8 ].map(i => kutija(`img/vila/v${i}.jpg`, "Giveaway žurka u vili")).join("")}</div></div>`;
 
 let MAPA = "";
 
@@ -196,7 +196,63 @@ const MALI = [ "cunami", "surreal", "thcf", "2soma", "popovska", "maraya", "hops
 
 const silueta = '<svg viewBox="0 0 100 125" aria-hidden="true"><circle cx="50" cy="42" r="20"/><path d="M12 125c0-26 17-44 38-44s38 18 38 44z"/></svg>';
 
-const FEST = () => `<div class="neon neon-fest" aria-hidden="true">${znak("n1")}${znak("n2")}</div><div class="omot">\n  <div class="f-deo1"><div class="f-mapa fx"><p class="m3-uputa">Pređi mišem ili klikni na naziv da vidiš gde je šta</p>${MAPA || "<p>Mapa se učitava…</p>"}</div></div>\n  <div class="f-deo2">\n  <div class="f-centar fx"><span class="oznaka">Line-up 2027</span><h2 class="naslov">Dve noći u Arsenalu</h2><p class="uvodni">Dve godine zaredom, dve noći u avgustu, od 20h do 5h. Imena za treću rundu objavljujemo jedno po jedno.</p></div>\n  <div class="f-lineup fx">${[ 1, 2, 3, 4, 5, 6 ].map(() => `<figure class="kutija lin-kart"><div class="lin-sl">${silueta}</div><figcaption><b>Uskoro</b><span class="mali">Još imena stiže</span></figcaption></figure>`).join("")}</div>\n  <div class="f-centar f-centar-m fx"><span class="oznaka">Nastupali kod nas</span></div>\n  <div class="f-bina fx">${D.bina.map(([s, n]) => [ s.replace("roster/bina-corona-rimski.jpg", "momenti/corona-rimski/f2.jpg"), n ]).map(([s, n]) => `<figure class="kutija"><img src="${IMG(s)}" alt="${n}" loading="lazy"><figcaption>${n}</figcaption></figure>`).join("")}</div>\n  <div class="f-mali fx">${MALI.map(k => `<figure class="kutija" tabindex="0"><img src="${IMG("img/fest26/" + k + ".jpg")}" alt="${IMENA[k]}" loading="lazy"><figcaption>${IMENA[k]}</figcaption></figure>`).join("")}</div>\n  <div class="f-komentari fx">${D.komentari.slice(0, 5).map(([t, g]) => `<figure><blockquote>${t}</blockquote><figcaption>YouTube, ${g}</figcaption></figure>`).join("")}</div>\n  <div class="f-uzrast fx"><b class="br">14+</b><p><strong>Uzrast.</strong> Na festival se ulazi sa najmanje 14 godina. Od 14 do 18 samo uz roditelja ili staratelja, koji takođe kupuje kartu.</p></div></div></div>`;
+const KART = (src, ime, kl = "") => `<figure class="kutija lu-k ${kl}"><img src="${IMG(src)}" alt="${ime}" loading="lazy"></figure>`;
+
+const LU = {
+2027: `<div class="f-lineup">${[ 1, 2, 3, 4, 5, 6 ].map(() => `<figure class="kutija lin-kart"><div class="lin-sl">${silueta}</div><figcaption><b>Uskoro</b><span class="mali">Još imena stiže</span></figcaption></figure>`).join("")}</div>`,
+2026: `<p class="lu-bina">Main stage</p><div class="lu-mreza lu-velike">${D.lineup26.map(([k, n]) => KART("img/kartice/26/" + k + ".jpg?v=2", n)).join("")}</div>\n    <p class="lu-bina">Ispod nule stage</p><button class="lu-otvori" type="button" aria-expanded="false" aria-controls="lu-in"><span>Prikaži ko je nastupao</span><span>Sakrij</span><i aria-hidden="true"></i></button>\n    <div class="lu-in" id="lu-in" hidden>${D.ispodNule.map(([dan, l]) => `<div class="lu-red"><p class="lu-dan">${dan}<span>${l.length} artista</span></p><div class="lu-tw"><button class="lu-str lu-str-l" type="button" aria-label="Nazad" hidden><i></i></button><div class="lu-male lu-tr">${l.map(([k, n]) => KART("img/ispodnule/" + k + ".jpg", n)).join("")}</div><button class="lu-str lu-str-d" type="button" aria-label="Dalje"><i></i></button></div></div>`).join("")}</div>`,
+2025: D.fest25.map(([dan, kad, l]) => `<p class="lu-bina">${dan}<span>${kad}</span></p><div class="lu-mreza lu-25">${l.map(([k, n, h]) => KART("img/kartice/25/" + k + ".jpg", n, h ? "hl" : "")).join("")}</div>`).join("")
+};
+
+const FEST = () => `<div class="neon neon-fest" aria-hidden="true">${znak("n1")}${znak("n2")}</div><div class="omot">\n  <div class="f-deo1">\n  <div class="f-centar fx"><span class="oznaka">Line-up</span><h2 class="naslov">Dve noći u Arsenalu</h2><p class="uvodni">Dve godine zaredom, dve noći u avgustu, od 20h do 5h. Imena za treću rundu puštamo jedno po jedno.</p>\n  <div class="lu-tabovi" role="tablist" aria-label="Line-up po godinama">${[ "2027", "2026", "2025" ].map((g, i) => `<button type="button" role="tab" data-lu="${g}" aria-selected="${!i}">${g}</button>`).join("")}</div></div>\n  ${[ "2027", "2026", "2025" ].map((g, i) => `<div class="lu-panel fx" role="tabpanel" data-lu-p="${g}"${i ? " hidden" : ""}>${LU[g]}</div>`).join("")}\n  </div>\n  <div class="f-deo2"><div class="f2-poz" aria-hidden="true"><i style="background-image:url('${IMG("img/fest-bina.jpg")}')"></i></div>${znak("n3 f2-neon")}${znak("n4 f2-neon")}\n  <div class="f-mapa-red">\n  <div class="f-mapa-info fx"><span class="oznaka">Mapa festivala</span><h2 class="naslov">Gde je šta</h2><p class="uvodni">Sve je u Kneževom arsenalu. Klikni ili pređi preko naziva na mapi da vidiš gde je šta.</p>\n  <div class="f-uzrast"><b class="br">14+</b><p><strong>Uzrast.</strong> Na festival se ulazi sa najmanje 14 godina. Od 14 do 18 samo uz roditelja ili staratelja, koji takođe kupuje kartu.</p></div></div>\n  <div class="f-mapa fx">${MAPA || "<p>Mapa se učitava…</p>"}</div></div>\n  <div class="f-centar f-centar-m fx"><span class="oznaka">Iz Arsenala</span><h2 class="naslov">Artisti koji su nastupali kod nas</h2></div>\n  <div class="f-bina fx">${D.bina.map(([s, n]) => [ s.replace("roster/bina-corona-rimski.jpg", "momenti/corona-rimski/f2.jpg"), n ]).map(([s, n]) => `<figure class="kutija"><img src="${IMG(s)}" alt="${n}" loading="lazy"><figcaption>${n}</figcaption></figure>`).join("")}</div>\n  <div class="f-mali fx">${MALI.map(k => `<figure class="kutija" tabindex="0"><img src="${IMG("img/fest26/" + k + ".jpg")}" alt="${IMENA[k]}" loading="lazy"><figcaption>${IMENA[k]}</figcaption></figure>`).join("")}</div>\n  <div class="f-komentari fx">${D.komentari.slice(0, 5).map(([t, g]) => `<figure><blockquote>${t}</blockquote><figcaption>YouTube, ${g}</figcaption></figure>`).join("")}</div></div></div>`;
+
+const luStanje = tr => {
+const w = tr.parentElement, kraj = tr.scrollWidth - tr.clientWidth;
+w.querySelector(".lu-str-l").hidden = tr.scrollLeft < 4;
+w.querySelector(".lu-str-d").hidden = tr.scrollLeft > kraj - 4;
+w.classList.toggle("na-pocetku", tr.scrollLeft < 4);
+w.classList.toggle("na-kraju", tr.scrollLeft > kraj - 4);
+};
+
+document.addEventListener("scroll", e => {
+if (e.target.classList && e.target.classList.contains("lu-tr")) luStanje(e.target);
+}, true);
+
+addEventListener("resize", () => $$(".lu-tr").forEach(luStanje));
+
+document.addEventListener("click", e => {
+const st = e.target.closest(".lu-str");
+if (st) {
+const tr = st.parentElement.querySelector(".lu-tr"), k = tr.querySelector(".lu-k"), korak = k ? (k.getBoundingClientRect().width + 10) * Math.max(1, Math.floor(tr.clientWidth / (k.getBoundingClientRect().width + 10)) - 1) : tr.clientWidth * .8;
+tr.scrollBy({
+left: st.classList.contains("lu-str-l") ? -korak : korak,
+behavior: "smooth"
+});
+return;
+}
+});
+
+document.addEventListener("click", e => {
+const o = e.target.closest(".lu-otvori");
+if (o) {
+const p = $("#lu-in"), otv = o.getAttribute("aria-expanded") !== "true";
+o.setAttribute("aria-expanded", otv);
+p.hidden = !otv;
+if (otv) {
+p.classList.add("vid");
+$$(".lu-tr", p).forEach(luStanje);
+}
+return;
+}
+const b = e.target.closest("[data-lu]");
+if (!b) return;
+const f = b.closest("#festival");
+$$("[data-lu]", f).forEach(x => x.setAttribute("aria-selected", x === b));
+$$("[data-lu-p]", f).forEach(p => {
+p.hidden = p.dataset.luP !== b.dataset.lu;
+if (!p.hidden) p.classList.add("vid");
+});
+});
 
 function mapaJS() {
 const fig = $("#mapa3d");
@@ -293,12 +349,13 @@ const cena = `<p class="cena sitno">${P.cena} mesečno na Patreonu · otkažeš 
 
 const ahNap = `<p class="sitno">Samo za punoletne. Svi u kadru su dali pristanak.</p>`;
 
-const AH = () => `<div class="omot"><div class="f-centar fx"><span class="oznaka">The Vault</span><h2 class="naslov">Zaključana arhiva</h2><p class="uvodni">Snimci koji ne mogu na YouTube. Vidiš da postoje, ali ne i šta je na njima.</p></div>\n    <div class="arhiva-mreza fx">${K.slice(0, 9).map((k, i) => `<figure><img src="${IMG(`img/tajna-${i % 12 + 1}.jpg`)}" alt="" loading="lazy"><span class="katanac">${katanac}</span><span class="traj">${k.trajanje}*</span><figcaption><b>${k.naslov}</b><span>${k.mamac.replace(/(\S+)\.$/, '<span class="red">$1</span>.')}</span></figcaption></figure>`).join("")}</div>\n    <div class="arhiva-dno fx">${ahDugme("Otključaj arhivu")}${cena}${ahNap}</div></div>`;
+const AH = () => `<div class="omot"><div class="f-centar fx"><span class="oznaka">The Vault</span><h2 class="naslov">Zaključana arhiva</h2><p class="uvodni">Snimci koji ne mogu na YouTube. Vidiš da postoje, ali ne i šta je na njima.</p></div>\n    </div><div class="arhiva-traka fx"><div class="arhiva-tok arhiva-mreza">${[ 0, 1 ].map(d => K.map((k, i) => `<figure${d ? ' aria-hidden="true"' : ""}><img src="${IMG(`img/tajna-${i % 12 + 1}.jpg`)}" alt="" loading="lazy"><span class="katanac">${katanac}</span><span class="traj">${k.trajanje}*</span><figcaption><b>${k.naslov}</b><span>${k.mamac.replace(/(\S+)\.$/, '<span class="red">$1</span>.')}</span></figcaption></figure>`).join("")).join("")}</div></div><div class="omot">\n    <div class="arhiva-dno fx">${ahDugme("Otključaj arhivu")}${cena}${ahNap}</div></div>`;
 
-const MREZE = [ [ "YouTube", "@lowlifelabel", "https://www.youtube.com/@lowlifelabel" ], [ "Instagram", "@lowlifepartylife", IG ], [ "Instagram label", "@lowlife.label", "https://www.instagram.com/lowlife.label/" ], [ "TikTok", "@lowlifemusicfestival", "https://www.tiktok.com/@lowlifemusicfestival" ], [ "Patreon", "The Vault", P.link ], [ "Mejl", "contact@lowlife.rs*", "mailto:contact@lowlife.rs" ] ];
+const MREZE = [ [ "YouTube", "@lowlifelabel", "https://www.youtube.com/@lowlifelabel" ], [ "Instagram", "@lowlifepartylife", IG ], [ "Instagram label", "@lowlife.label", "https://www.instagram.com/lowlife.label/" ], [ "TikTok", "@lowlifemusicfestival", "https://www.tiktok.com/@lowlifemusicfestival" ], [ "Patreon", "The Vault", P.link ], [ "Mejl", "contact@lowlife.rs", "mailto:contact@lowlife.rs" ] ];
 
 const crtajFuter = () => {
-$("#kontakt").innerHTML = `<div class="omot"><div class="u"><div class="fx"><span class="oznaka">Kontakt</span><h2>Prati nas</h2><p style="margin-top:12px">Brendovi, partneri, nastupi i saradnje: piši na mejl.</p></div><ul class="fx">${MREZE.map(([a, b, l]) => `<li><a href="${l}" target="_blank" rel="noopener"><b>${a}</b><span>${b}</span></a></li>`).join("")}</ul></div><div class="dno"><span>© ${(new Date).getFullYear()} Low Life · Knežev arsenal, Kragujevac</span><button class="n-jezik" type="button" data-jezik><b data-j="sr">SR</b> / <b data-j="en">EN</b></button></div></div>`;
+const str = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+$("#kontakt").innerHTML = `<div class="omot f2"><div class="f2-gore"><div class="f2-poziv fx"><span class="oznaka">Kontakt</span><h2 class="f2-naslov"><span>Vidimo se</span><em>u Arsenalu.</em></h2><p>Brendovi, saradnje, nastupi: piši na mejl.</p><a class="f2-mejl" href="mailto:contact@lowlife.rs"><span>contact@lowlife.rs</span>${str}</a></div><div class="f2-mreze fx"><p class="mali">Prati nas</p><ul>${MREZE.filter(m => m[0] !== "Mejl").map(([a, b, l]) => `<li><a href="${l}" target="_blank" rel="noopener"><b>${a}</b><span>${b}</span>${str}</a></li>`).join("")}</ul></div></div><div class="f2-dno"><span>© ${(new Date).getFullYear()} Low Life · Knežev arsenal, Kragujevac</span><a class="f2-vrh" href="#pocetak">Nazad na vrh</a><button class="n-jezik" type="button" data-jezik><b data-j="sr">SR</b> / <b data-j="en">EN</b></button></div></div><div class="f2-znak" aria-hidden="true">Lowlife</div>`;
 };
 
 let io;
@@ -530,14 +587,8 @@ easing: "ease-out",
 fill: "both"
 }).finished.then(() => {
 document.body.classList.remove("pre-uvoda");
-$("#nav").animate([ {
-opacity: 0
-}, {
-opacity: 1
-} ], {
-duration: 400
-});
 u.remove();
+navRadja();
 });
 };
 addEventListener("pointerdown", leti, {
@@ -550,6 +601,115 @@ addEventListener("keydown", leti, {
 signal: preskoci.signal
 });
 setTimeout(leti, 1680);
+}
+
+function navRadja() {
+const pil = $(".n-pil"), logo = $(".n-logo svg"), desno = $(".n-desno");
+if (!pil || !logo) return;
+const w = pil.offsetWidth, h = pil.offsetHeight, r = h / 2, lr = logo.getBoundingClientRect(), pr = pil.getBoundingClientRect();
+const ns = "http://www.w3.org/2000/svg", sv = document.createElementNS(ns, "svg");
+sv.setAttribute("class", "n-neon");
+sv.setAttribute("viewBox", `0 0 ${w} ${h}`);
+sv.setAttribute("aria-hidden", "true");
+const y0 = 1, y1 = h - 1, x0 = Math.max(r, lr.left - pr.left + lr.width / 2);
+const putevi = [ `M${x0} ${y0} L${w - r} ${y0} A${r - 1} ${r - 1} 0 0 1 ${w - 1} ${r}`, `M${x0} ${y1} L${w - r} ${y1} A${r - 1} ${r - 1} 0 0 0 ${w - 1} ${r}`, `M${x0} ${y0} L${r} ${y0} A${r - 1} ${r - 1} 0 0 0 1 ${r}`, `M${x0} ${y1} L${r} ${y1} A${r - 1} ${r - 1} 0 0 1 1 ${r}` ];
+putevi.forEach((d, i) => {
+const p = document.createElementNS(ns, "path");
+p.setAttribute("d", d);
+p.setAttribute("pathLength", "1");
+sv.appendChild(p);
+p.animate([ {
+strokeDashoffset: 1
+}, {
+strokeDashoffset: 0
+} ], {
+duration: i < 2 ? 520 : 240,
+easing: "cubic-bezier(.3,0,.15,1)",
+fill: "both"
+});
+});
+pil.appendChild(sv);
+sv.animate([ {
+opacity: 1
+}, {
+opacity: 1,
+offset: .45
+}, {
+opacity: 0
+} ], {
+duration: 1200,
+easing: "ease-in",
+fill: "forwards"
+}).finished.then(() => sv.remove());
+const bl = document.createElement("i");
+bl.className = "n-blesak";
+pil.appendChild(bl);
+bl.animate([ {
+opacity: 0,
+transform: "translate(50%,-50%) scale(.3)"
+}, {
+opacity: 1,
+transform: "translate(50%,-50%) scale(1)",
+offset: .35
+}, {
+opacity: 0,
+transform: "translate(50%,-50%) scale(1.6)"
+} ], {
+duration: 520,
+delay: 430,
+easing: "ease-out",
+fill: "both"
+}).finished.then(() => bl.remove());
+const levo = Math.round(lr.right - pr.left + 10);
+pil.animate([ {
+clipPath: `inset(0 ${w - levo}px 0 0 round ${r}px)`
+}, {
+clipPath: `inset(0 0 0 0 round ${r}px)`
+} ], {
+duration: 560,
+delay: 90,
+easing: "cubic-bezier(.3,0,.15,1)",
+fill: "backwards"
+});
+logo.animate([ {
+filter: "drop-shadow(0 0 0 #b47bff)"
+}, {
+filter: "drop-shadow(0 0 10px #c79bff) brightness(1.6)",
+offset: .25
+}, {
+filter: "drop-shadow(0 0 0 #b47bff)"
+} ], {
+duration: 700,
+easing: "ease-out"
+});
+$$(".n-logo > :not(svg), .n-linkovi > *", pil).forEach((el, i) => el.animate([ {
+opacity: 0,
+transform: "translateX(-14px)",
+filter: "blur(6px)"
+}, {
+opacity: 1,
+transform: "none",
+filter: "blur(0)"
+} ], {
+duration: 380,
+delay: 200 + i * 45 + i % 2 * 12,
+easing: "cubic-bezier(.2,.8,.2,1)",
+fill: "backwards"
+}));
+if (desno) desno.animate([ {
+opacity: 0,
+transform: "scale(.85)",
+filter: "blur(6px)"
+}, {
+opacity: 1,
+transform: "none",
+filter: "blur(0)"
+} ], {
+duration: 420,
+delay: 560,
+easing: "cubic-bezier(.2,.8,.2,1)",
+fill: "backwards"
+});
 }
 
 io = new IntersectionObserver(u => u.forEach(x => {
@@ -713,44 +873,65 @@ prevedi();
 
 oznaciJezik();
 
-{
-const GRANICE = "#o-nama,#label,#zurke,#giveaway,#festival,.f-deo2,#traka,#kontakt";
-let zakljucano = 0, poslednji = 0, cekaj;
-const tacke = () => $$(GRANICE).map(e => Math.round(e.getBoundingClientRect().top + scrollY));
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+const h = document.documentElement;
+let cilj = 0, poz = 0, rad = 0, tPre = 0;
+const max = () => h.scrollHeight - innerHeight;
+const stani = () => {
+if (rad) {
+cancelAnimationFrame(rad);
+rad = 0;
+h.style.scrollBehavior = "";
+}
+};
+const tik = now => {
+const dt = Math.min(64, now - tPre || 16.7);
+tPre = now;
+const k = 1 - Math.pow(1 - .13, dt / 16.7);
+poz += (cilj - poz) * k;
+if (Math.abs(cilj - poz) < .5) {
+poz = cilj;
+scrollTo(0, poz);
+rad = 0;
+h.style.scrollBehavior = "";
+return;
+}
+scrollTo(0, poz);
+rad = requestAnimationFrame(tik);
+};
+const unutra = (el, d) => {
+for (;el && el !== document.body && el !== h; el = el.parentElement) {
+const st = getComputedStyle(el).overflowY;
+if ((st === "auto" || st === "scroll") && el.scrollHeight > el.clientHeight + 1 && (d > 0 ? el.scrollTop + el.clientHeight < el.scrollHeight - 1 : el.scrollTop > 0)) return true;
+}
+return false;
+};
 addEventListener("wheel", e => {
-if (e.ctrlKey || kom || $("dialog[open]") || $("#tel-meni.otv") || e.target.closest(".f-bina, textarea")) return;
-const sad = performance.now();
-if (zakljucano) {
-e.preventDefault();
-poslednji = sad;
+if (e.ctrlKey || e.defaultPrevented || kom || $("dialog[open]") || $("#tel-meni.otv") || document.body.classList.contains("pre-uvoda")) return;
+if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.target.closest("textarea")) {
+stani();
 return;
 }
 const d = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerHeight : 1);
 if (!d) return;
-const y = scrollY, cilj = y + d;
-const g = tacke().filter(t => d > 0 ? t > y + 1 && t <= cilj : t < y - 1 && t >= cilj).sort((a, b) => d > 0 ? a - b : b - a)[0];
-if (g === undefined) return;
-e.preventDefault();
-const h = document.documentElement;
-h.style.scrollBehavior = "auto";
-const y0 = y, t0 = sad, traj = Math.min(380, 160 + Math.abs(g - y0) * .5), ease = t => 1 - Math.pow(1 - t, 3);
-const korak = now => {
-const t = Math.min(1, (now - t0) / traj);
-scrollTo(0, y0 + (g - y0) * ease(t));
-if (t < 1) requestAnimationFrame(korak); else h.style.scrollBehavior = "";
-};
-requestAnimationFrame(korak);
-zakljucano = 1;
-poslednji = sad;
-clearInterval(cekaj);
-cekaj = setInterval(() => {
-const n = performance.now();
-if (n - t0 > 550 && n - poslednji > 220) {
-zakljucano = 0;
-clearInterval(cekaj);
+if (unutra(e.target, d)) {
+stani();
+return;
 }
-}, 50);
+e.preventDefault();
+if (!rad) {
+poz = cilj = scrollY;
+tPre = performance.now();
+}
+cilj = Math.max(0, Math.min(max(), cilj + d));
+h.style.scrollBehavior = "auto";
+if (!rad) rad = requestAnimationFrame(tik);
 }, {
 passive: false
+});
+addEventListener("pointerdown", stani, true);
+addEventListener("keydown", stani, true);
+addEventListener("touchstart", stani, {
+passive: true
 });
 }

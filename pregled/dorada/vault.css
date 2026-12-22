@@ -1,0 +1,133 @@
+
+
+
+html[data-p-vault="a"] .podrum-silazak { height: 70dvh; }
+html[data-p-vault="b"] .podrum-silazak { height: 58dvh; }
+html[data-p-vault="c"] .podrum-silazak { height: 78dvh; }
+.podrum-silazak p { top: auto; margin: 0; line-height: 1.2; }
+.podrum-silazak span { margin-top: 4px; }
+
+
+.podrum-sadrzaj.vlt-on > :not(.vlt) { display: none !important; }
+.vlt { width: 100%; max-width: 1320px; margin: 0 auto; --z: #39ff7a; --z2: #8dffb2; color: #e4ffec; }
+
+
+.vlt-glava { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.vlt-k { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 7px 16px; border-radius: 99px; background: rgb(57 255 122 / .1); box-shadow: inset 0 0 0 1px rgb(57 255 122 / .45); font: 700 .85rem/1 "Chakra Petch", monospace; letter-spacing: .16em; text-transform: uppercase; color: var(--z2); }
+.vlt-k i { width: 9px; height: 9px; border-radius: 50%; background: #ff2a4a; box-shadow: 0 0 12px #ff2a4a; animation: rec 1.2s steps(1) infinite; }
+.vlt-k2 { margin-bottom: 12px; }
+.vlt-naslov { margin: 0; font: 400 clamp(2.4rem, 5vw, 4.6rem)/.95 Anton, sans-serif !important; text-transform: uppercase; color: #f1fff5; }
+.vlt-naslov span { display: block; margin-bottom: 10px; font: 400 clamp(1.2rem, 1.8vw, 1.7rem)/1 "Tilt Neon", "Chakra Petch", sans-serif; letter-spacing: .3em; color: var(--z); text-shadow: 0 0 14px rgb(57 255 122 / .8); }
+.vlt-uvod { max-width: 52ch; margin: 16px auto 0; font-size: clamp(1rem, 1.25vw, 1.2rem); line-height: 1.45; color: #c9f5d6; }
+
+
+.vt { position: relative; overflow: hidden; margin: clamp(24px, 3vw, 40px) calc(-1 * var(--ivica, 20px)); padding: 10px 0; -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.vt-tok { display: flex; width: max-content; will-change: transform; }
+.vt { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.vt.vuce { cursor: grabbing; }
+.vt.vuce .vk { pointer-events: none; }
+.vt img, .vt video { -webkit-user-drag: none; user-select: none; }
+
+.vk { position: relative; flex: none; width: clamp(170px, 17vw, 250px); aspect-ratio: 4 / 5; margin: 0 10px 0 0; border-radius: 14px; overflow: hidden; background: #000; cursor: pointer; box-shadow: 0 0 0 1px rgb(141 255 178 / .22), 0 14px 30px rgb(0 0 0 / .5); transition: transform .3s cubic-bezier(.2, .8, .2, 1), box-shadow .3s; text-align: left; }
+.vk video { width: 100%; height: 100%; object-fit: cover; filter: blur(9px) brightness(.6) saturate(.8); transform: scale(1.18); pointer-events: none; }
+.vk:hover, .vk:focus-visible { transform: translateY(-5px); box-shadow: 0 0 0 2px var(--z), 0 0 36px rgb(57 255 122 / .45); outline: none; }
+.vk-kat { position: absolute; top: 10px; left: 10px; width: 32px; height: 32px; border-radius: 9px; background: rgb(0 0 0 / .55); display: grid; place-items: center; }
+.vk-kat svg { width: 15px; height: 15px; fill: var(--z); }
+.vk-traj { position: absolute; top: 10px; right: 10px; padding: 5px 8px; border-radius: 7px; background: rgb(0 0 0 / .6); font: 700 .72rem/1 "Chakra Petch", sans-serif; letter-spacing: .06em; color: #fff; }
+.vk figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 34px 12px 12px; background: linear-gradient(transparent, rgb(0 0 0 / .88)); }
+.vk figcaption b { display: block; font: 400 clamp(1.05rem, .9rem + .5vw, 1.35rem)/1 Anton, sans-serif; text-transform: uppercase; color: #fff; }
+.vk figcaption span { display: block; margin-top: 5px; font-size: .8rem; line-height: 1.3; color: #c9e9d4; }
+.vk-crno { display: inline !important; margin: 0 !important; padding: 0 .15em; border-radius: 2px; background: #dfeee5; color: #dfeee5 !important; }
+
+
+.vlt-kasa { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.vlt-kasa .dugme { min-width: 260px; justify-content: center; }
+.vlt-cena { margin: 0; font: 700 .85rem/1.3 "Chakra Petch", sans-serif; letter-spacing: .06em; color: #b9ffcf; }
+.vlt-18 { display: flex; align-items: center; gap: 10px; max-width: 520px; margin: 2px 0 0; font-size: .86rem; line-height: 1.4; color: #a9d9b8; text-align: left; }
+.vlt-18 b { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 2px solid var(--z); border-radius: 50%; font: 700 .9rem/1 "Chakra Petch", sans-serif; color: #dcffe8; box-shadow: 0 0 12px rgb(57 255 122 / .4); }
+
+
+.vlt-give { margin-top: clamp(48px, 6vw, 84px); padding-top: clamp(28px, 3.5vw, 44px); border-top: 1px solid rgb(141 255 178 / .18); text-align: left; }
+.vlt-g-glava { max-width: 640px; margin-bottom: clamp(18px, 2vw, 26px); }
+.vlt-g-glava h3 { margin: 0; font: 400 clamp(1.8rem, 3vw, 2.8rem)/1 Anton, sans-serif; text-transform: uppercase; color: #f1fff5; }
+.vlt-g-glava p:not(.vlt-k) { margin: 10px 0 0; color: #c9f5d6; line-height: 1.45; }
+.vlt-platno { position: relative; overflow: hidden; border-radius: 18px; aspect-ratio: 16 / 9; background: linear-gradient(180deg, rgb(2 10 5 / .35), rgb(2 10 5 / .15) 40%, rgb(2 10 5 / .85)), var(--sl) center / cover no-repeat, #04100a; box-shadow: 0 0 0 1px rgb(141 255 178 / .2); }
+.vlt-zn { position: absolute; top: 16px; left: 16px; padding: 8px 12px 7px; border-radius: 10px; background: rgb(0 0 0 / .55); backdrop-filter: blur(8px); font: 400 clamp(.9rem, .8rem + .4vw, 1.15rem)/1 Anton, sans-serif; text-transform: uppercase; letter-spacing: .04em; color: #fff; }
+.vlt-zn::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #ff4d6d; box-shadow: 0 0 10px #ff4d6d; vertical-align: .15em; }
+.vlt-play { position: absolute; top: 50%; left: 50%; translate: -50% -50%; width: max-content; text-align: center; }
+.vlt-play .yt { width: 92px; height: 64px; margin: 0 auto 12px; border-radius: 18px; display: grid; place-items: center; background: rgb(57 255 122 / .35); backdrop-filter: blur(6px); box-shadow: 0 0 0 1px rgb(255 255 255 / .2), 0 10px 40px rgb(0 0 0 / .5); }
+.vlt-play .yt::after { content: ""; margin-left: 5px; border-left: 22px solid #fff; border-block: 13px solid transparent; }
+.vlt-play b { display: block; font: 400 clamp(1.4rem, 1rem + 1.2vw, 2.2rem)/1 Anton, sans-serif; text-transform: uppercase; color: #fff; text-shadow: 0 2px 18px rgb(0 0 0 / .7); }
+.vlt-play span { display: block; margin-top: 6px; color: #dcefe2; font-size: .9rem; text-shadow: 0 1px 10px rgb(0 0 0 / .8); }
+.vf { position: relative; margin: 0; overflow: hidden; border-radius: 12px; background: #04100a; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12); }
+.vf img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
+.vf:hover img { transform: scale(1.06); }
+
+
+.vg-a .vg-red { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 12px; align-items: stretch; }
+.vg-a .vlt-platno { aspect-ratio: auto; min-height: 100%; }
+.vlt-fotke { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.vlt-fotke .vf { aspect-ratio: 3 / 4; }
+
+
+.vlt-vrh { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(20px, 3vw, 48px); align-items: end; text-align: left; }
+.vlt-glava.levo { align-items: flex-start; text-align: left; } .vlt-glava.levo .vlt-uvod { margin-left: 0; }
+.vlt-kasa.desno { align-items: stretch; padding: 22px; border-radius: 18px; background: rgb(3 14 8 / .8); backdrop-filter: blur(8px); box-shadow: inset 0 0 0 1px rgb(57 255 122 / .3); }
+.vlt-kasa.desno .dugme { width: 100%; min-width: 0; }
+.vlt-mamci { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: clamp(22px, 2.6vw, 34px) 0 0; padding: 0; list-style: none; text-align: left; }
+.vlt-mamci li { padding: 14px 16px; border-radius: 14px; background: rgb(3 14 8 / .78); box-shadow: inset 0 0 0 1px rgb(57 255 122 / .25); }
+.vlt-mamci b { display: block; font: 400 1.25rem/1.05 Anton, sans-serif; text-transform: uppercase; color: #5dff95; }
+.vlt-mamci span { display: block; margin-top: 4px; font-size: .86rem; line-height: 1.35; color: #c9f5d6; }
+.vlt-traka-n { display: flex; align-items: center; gap: 14px; margin: 6px 0 0; font: 700 .8rem/1 "Chakra Petch", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--z2); }
+.vlt-traka-n::before, .vlt-traka-n::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgb(57 255 122 / .4), transparent); }
+.vt-foto { margin-top: 14px; }
+.vt-foto .vf { flex: none; width: clamp(220px, 22vw, 330px); aspect-ratio: 4 / 3; margin-right: 10px; }
+
+
+.vlt-tocak { position: relative; height: clamp(330px, 34vw, 430px); margin: clamp(18px, 2vw, 28px) calc(-1 * var(--ivica, 20px)) clamp(10px, 2vw, 20px); perspective: 1500px; perspective-origin: 50% 40%; overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.vlt-prsten { --w: clamp(150px, 13vw, 200px); --r: calc(var(--w) * 1.98); position: absolute; left: 50%; top: 50%; width: var(--w); aspect-ratio: 4 / 5; margin: calc(var(--w) * -.62) 0 0 calc(var(--w) / -2); transform-style: preserve-3d; animation: vlt-vrti 46s linear infinite; }
+.vlt-tocak:hover .vlt-prsten { animation-play-state: paused; }
+.vlt-prsten .vk { position: absolute; inset: 0; width: auto; margin: 0; transform: rotateY(calc(var(--i) * 360deg / var(--n))) translateZ(var(--r)); backface-visibility: hidden; }
+.vlt-prsten .vk:hover, .vlt-prsten .vk:focus-visible { transform: rotateY(calc(var(--i) * 360deg / var(--n))) translateZ(calc(var(--r) + 24px)); }
+@keyframes vlt-vrti { from { transform: rotateX(-6deg) rotateY(0); } to { transform: rotateX(-6deg) rotateY(-360deg); } }
+@media (prefers-reduced-motion: reduce) { .vlt-prsten { animation: none; transform: rotateX(-6deg); } }
+.vlt-kolaz { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(120px, 11vw, 170px); gap: 10px; }
+.vlt-kolaz .vlt-platno { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+
+@media (max-width: 1100px) {
+  .vg-a .vg-red { grid-template-columns: minmax(0, 1fr); } .vg-a .vlt-platno { aspect-ratio: 16 / 9; min-height: 0; }
+  .vlt-mamci { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .vlt-vrh { grid-template-columns: minmax(0, 1fr); }
+  .vk { width: 150px; } .vk figcaption span { font-size: .72rem; } .vk figcaption b { font-size: 1rem; }
+  .vlt-fotke { grid-template-columns: repeat(2, minmax(0, 1fr)); } .vlt-fotke .vf { aspect-ratio: 4 / 3; }
+  .vlt-kolaz { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 110px; }
+  .vlt-play .yt { width: 70px; height: 50px; } .vlt-play span { display: none; }
+  .vlt-kasa .dugme { min-width: 0; width: 100%; }
+  .vlt-18 { font-size: .8rem; }
+  .vlt-mamci li { padding: 12px; } .vlt-mamci b { font-size: 1.05rem; } .vlt-mamci span { font-size: .78rem; }
+  .vt-foto .vf { width: 200px; }
+  .vlt-prsten { --w: 118px; --r: calc(var(--w) * 1.98); }
+  .vlt-tocak { height: 270px; }
+}
+.karta .unutra h2.vlt-naslov { font-size: clamp(2.4rem, 5vw, 4.6rem) !important; line-height: .95 !important; }
+@media (max-width: 760px) { .karta .unutra h2.vlt-naslov { font-size: clamp(2.2rem, 10vw, 2.8rem) !important; } }
+
+
+.vlt-platno-vid { background: #04100a; }
+.vlt-platno-vid .vlt-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.vlt-platno-vid::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgb(0 0 0 / .3), transparent 28%, transparent 62%, rgb(0 0 0 / .65)); }
+.vlt-platno-vid .vlt-zn { z-index: 2; }
+.vlt-yt-n { position: absolute; z-index: 2; left: 16px; bottom: 14px; display: inline-flex; align-items: center; gap: 9px; font: 700 .8rem/1 "Chakra Petch", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 8px rgb(0 0 0 / .8); }
+.vlt-yt-n i { position: relative; flex: none; width: 24px; height: 17px; border-radius: 5px; background: #ff0033; }
+.vlt-yt-n i::after { content: ""; position: absolute; left: 9px; top: 4.5px; border-left: 8px solid #fff; border-block: 4px solid transparent; }
+
+.vlt-b-vila { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(18px, 2.6vw, 40px); align-items: center; margin-top: clamp(14px, 1.6vw, 22px); text-align: left; }
+.vlt-b-vila .vlt-g-glava { margin: 0; }
+@media (max-width: 760px) { .vlt-b-vila { grid-template-columns: minmax(0, 1fr); } .vlt-yt-n { font-size: .7rem; left: 12px; bottom: 10px; } }
+.vlt-b-vila .vlt-k2 { display: none; } 
+
+
+.podrum-silazak p { font: 400 clamp(1.5rem, 1.1rem + 1.3vw, 2.3rem)/1.1 "Tilt Neon", "Chakra Petch", sans-serif; letter-spacing: .3em; color: #b9ffd0; text-shadow: 0 0 10px rgb(57 255 122 / .9), 0 0 28px rgb(57 255 122 / .5); }
+.podrum-silazak span { font-size: 1.3rem; }

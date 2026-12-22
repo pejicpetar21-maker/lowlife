@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sr">
+<html lang="sr-Latn">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,14 +7,42 @@
 <meta name="theme-color" content="#050308">
 <title>Low Life</title>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="v2.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dorada/nav.css"><link rel="stylesheet" href="dorada/glatko.css"><link rel="stylesheet" href="dorada/label.css"><link rel="stylesheet" href="dorada/festival.css"><link rel="stylesheet" href="dorada/vault.css"><script>window.KONACNO = 1;</script>
+<script src="dorada/primeri.js"></script>
 </head>
 <body class="pre-uvoda">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="znak" viewBox="0 0 438 663"><path d="M0 0h83v583h355v80H0z"/><path d="M130 0h77v468h231v83H130z"/><path d="M253 0h71v416h-71z"/><path d="M367 0h71v416h-71z"/></symbol>
-  <symbol id="katanac" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M6 14h3v-4a7 7 0 0 1 14 0v4h3v15H6zm6 0h8v-4a4 4 0 0 0-8 0z"/></symbol>
+  
+  <symbol id="word" viewBox="1332 635 410 532">
+    <path d="M1332 635h50v254h145v49h-195z"/>
+    <path fill-rule="evenodd" d="M1410 635h117v231h-117zM1454 680v140h28V692z"/>
+    <path d="M1548 635h46v240l27-25V729h45v121l24 25V635h52v303h-66l-32-48-32 48h-64z"/>
+    <path d="M1332 960h53v157h69v50h-122z"/>
+    <path d="M1475 960h46v30l-46 26zM1475 1040l46-28v155h-46z"/>
+    <path d="M1548 960h82v43h-36v37h32l-8 43h-24v84h-46z"/>
+    <path d="M1651 960h91v45h-45v35h40v43h-40v39h45v45h-91z"/>
+  </symbol>
+  <symbol id="mark" viewBox="0 0 438 663">
+    <path d="M0 0h83v583h355v80H0zM130 0h77v468h231v83H130zM253 0h71v416h-71zM367 0h71v416h-71z"/>
+  </symbol>
+  <symbol id="mono" viewBox="284 135 332 620">
+    <path d="M480 135h35l-58 255h159l-8 35H412z"/>
+    <path d="M505 335h35l-60 284H284l8-35h156z"/>
+    <path d="M403 476h36l-54 244h166l-8 35H340z"/>
+  </symbol>
+  
+  <symbol id="i-kugla" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 2v5"/><circle cx="16" cy="18" r="11"/><path d="M5.6 14.5h20.8M5.6 21.5h20.8M16 7c-6.5 6-6.5 16 0 22M16 7c6.5 6 6.5 16 0 22"/></g></symbol>
+  <symbol id="i-profil" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="11" r="6"/><path d="M5 28c1.500-6 6-9 11-9s9.500 3 11 9"/></g></symbol>
+  <symbol id="i-kamera" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 10h6l2.500-4h7L22 10h6v16H4z"/><circle cx="16" cy="17.500" r="5"/></g></symbol>
+  <symbol id="i-kuca" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 15 16 4l13 11M6 13v15h20V13"/><circle cx="16" cy="19" r="4.6"/></g><circle cx="16" cy="19" r="1.8"/></symbol>
+  <symbol id="i-vesalica" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M12.5 8.5a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.200-1.500 2.300L3.500 23.200c-1.400 1-.7 3.300 1 3.300h23c1.700 0 2.400-2.300 1-3.300L16 14"/></symbol>
+  <symbol id="i-munja" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M18.500 3 6 18.500h9L13 29l13-16h-9.500z"/></symbol>
+  <symbol id="i-kesa" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round" d="M5 10h22l-2 18H7zM11 13V8a5 5 0 0 1 10 0v5"/></symbol>
+  <symbol id="i-katanac" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M6 14h3v-4a7 7 0 0 1 14 0v4h3v15H6zm6 0h8v-4a4 4 0 0 0-8 0z"/></symbol>
 </svg>
+
 
 <div class="uvod" id="uvod" aria-hidden="true">
   <svg viewBox="-20 -20 478 703"><g>
@@ -22,35 +50,298 @@
     <path pathLength="1" d="M253 0h71v416h-71z"/><path pathLength="1" d="M367 0h71v416h-71z"/></g></svg>
 </div>
 
-<header class="nav nav-b" id="nav"></header>
-<nav class="tel-meni" id="tel-meni" aria-label="Meni"></nav>
+<div id="bina"><main id="tocak">
 
-<main>
-  <section class="hero hero-a" id="pocetak" data-sek="hero"></section>
-  <section class="sek" id="o-nama" data-sek="onama" data-vodeni="Low Life" data-foto="img/onama-publika.jpg"></section>
-  <section class="sek lab2" id="label" data-sek="label" data-vodeni="Label"></section>
-  <section class="sek" id="zurke" data-sek="zurke" data-vodeni="Žurke" data-foto="img/zurka.jpg"></section>
-  <section class="sek" id="giveaway" data-sek="vila" data-vodeni="Giveaway"></section>
-  <section class="sek fest2" id="festival" data-sek="festival" data-vodeni="Arsenal" data-foto="img/kartica-festival.jpg"></section>
-  <div class="traka traka-a" id="traka" data-sek="traka"></div>
-  <section class="sek ah2" id="afterhours" data-sek="afterhours" data-vodeni="18+" data-foto="img/fest26/g2.jpg"></section>
-</main>
-<footer class="futer" id="kontakt"></footer>
 
-<dialog class="app" id="app">
-  <div class="app-u">
-    <div class="app-ikona"><svg><use href="#znak"/></svg></div>
-    <h2>Low Life app</h2>
-    <span class="uskoro mali">Dolazi uskoro</span>
-    <p>Aplikacija stiže uskoro. Prvi saznaju oni koji prate @lowlifepartylife.</p>
-    <div class="dugmad"><a class="dugme" href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener">Prati najave</a><button class="dugme sporedno" type="button" data-zatvori>Zatvori</button></div>
+<section class="karta pocetak aktivna" id="pocetak">
+  <div class="izbor-poz podrazumevana">
+    <picture><source media="(max-aspect-ratio: 4/5)" srcset="img/hero-tall.jpg"><img src="img/hero-wide.jpg" alt="Publika i glavna bina na Low Life festivalu u Kragujevcu"></picture>
+    <video class="hero-dron" data-siroko="video/hero-film.mp4" data-usko="video/hero-film-tel.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+  </div>
+  <div class="izbor-poz" data-za="label"><img src="img/showtime-veliki.jpg" alt=""></div>
+  <div class="izbor-poz" data-za="zurke"><img src="img/kartica-zurke.jpg" alt=""></div>
+  <div class="izbor-poz" data-za="festival"><img src="img/kartica-festival.jpg" alt=""></div>
+
+  <div class="izbor-poz" data-za="podrum"><img src="img/kartica-afterhours.jpg" alt=""></div>
+
+  <div class="unutra">
+    <svg class="glavni-logo" role="img" aria-label="Low Life"><use href="#word"/></svg>
+    <div class="pocetak-red">
+      <div class="pocetak-tekst">
+        <p class="p-k">Kragujevac · od 2023.</p>
+        <h1>Ozbiljna muzika.<br><span>Neozbiljni ljudi.</span></h1>
+        <p id="izbor-opis">Četiri dela jedne ekipe. Izaberi gde upadaš.</p>
+        <div class="p-dugmad"><a class="dugme puno" href="#festival">Festival 2027 · uskoro</a><a class="p-ig" href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener">Prati @lowlifepartylife ↗</a></div>
+      </div>
+      <nav class="izbori" aria-label="Delovi sajta">
+        <a href="#label" data-opis="Naša producentska kuća, artisti i izdanja."><span class="hk"><img src="img/showtime-veliki.jpg" alt=""><b>Label</b><svg aria-hidden="true"><use href="#mono"/></svg></span></a>
+        <a href="#zurke" data-opis="Klubovi, čaurnica i giveaway eventi."><span class="hk"><img src="img/kartica-zurke.jpg" alt=""><b>Žurke</b><svg aria-hidden="true"><use href="#i-kugla"/></svg></span></a>
+        <a href="#festival" data-opis="Dve noći u Kneževom arsenalu."><span class="hk"><img src="img/kartica-festival.jpg" alt=""><b>Festival</b><svg aria-hidden="true"><use href="#mark"/></svg></span></a>
+
+        <a href="#podrum" data-opis="Ono što YouTube ne sme da pusti. Samo za punoletne."><span class="hk"><img src="img/kartica-afterhours.jpg" alt=""><b>The Vault</b><svg aria-hidden="true"><use href="#i-katanac"/></svg></span></a>
+
+      </nav>
+    </div>
+  </div>
+</section>
+
+
+<section class="karta label" id="label" data-prelaz="okret">
+  <canvas class="poz" data-poz="label" aria-hidden="true"></canvas>
+  <div class="unutra la">
+    <header class="la-glava">
+      <svg class="neon znak-label" viewBox="274 125 352 640" role="img" aria-label="Lowlife Label logo"><path d="M515 135 480 135 412 425 484 425 448 584 415 584 439 476 403 476 378 584 292 584 284 619 371 619 340 755 543 755 551 720 385 720 407 619 480 619 521 425 608 425 616 390 528 390 540 335 505 335 492 390 457 390z"/></svg>
+      <div><p class="la-mala">Lowlife Label</p><h2>Artisti sa našeg labela</h2></div>
+    </header>
+    <section class="la-potpisani" id="roster"></section>
+  </div>
+</section>
+
+
+<section class="karta zurke" id="zurke" data-prelaz="strana">
+  <canvas class="poz" data-poz="zurke" aria-hidden="true"></canvas>
+  <div class="unutra">
+    <header class="z-glava">
+      <h2>Žurke<span class="neon-pismo" aria-hidden="true">Low Life</span></h2>
+      <div><a class="z-link" href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener">Prati najave na Instagramu ↗</a></div>
+    </header>
+    <section class="z-indeks" aria-label="Sve žurke">
+      <div><div class="z-ih"><span>Br.</span><span>Datum</span><span>Žurka</span><span>Gde / ko</span></div><ol id="z-lista"></ol></div>
+      <aside class="z-pregled" aria-live="polite"><div class="z-okvir"><img id="z-velika" src="" alt=""></div><div class="z-cap"><b id="z-ime"></b><span id="z-dat"></span></div><div class="z-mini" id="z-mini"></div></aside>
+    </section>
+    <section class="z-traka" aria-labelledby="z-give">
+      <div class="z-traka-u">
+        <div><span class="z-oznaka">● Povremeno, bez najave</span><h3 id="z-give">Giveaway<br>event</h3></div>
+        <div class="z-traka-tekst"><p>Žurka na koju karta ne može da se kupi. Jedini ulaz je giveaway. Kad krene, javljamo ovde i na Instagramu, a dobitnici dobijaju poruku sa svim detaljima.</p>
+          <ul><li>Ne prodaje se</li><li>Samo dobitnici</li><li>Detalji u poruci</li></ul>
+          <a class="dugme z-dugme" href="#podrum">Kako je bilo prošli put? →</a></div>
+        <figure><img src="img/zurke/tajna-lokacija.jpg" alt="Giveaway event, publika sa svetlima telefona" loading="lazy"></figure>
+      </div>
+      <div class="z-vrti" aria-hidden="true"><span>Karta se ne kupuje ✕ Jedini ulaz je giveaway ✕ Karta se ne kupuje ✕ Jedini ulaz je giveaway ✕ Karta se ne kupuje ✕ Jedini ulaz je giveaway ✕&nbsp;</span><span>Karta se ne kupuje ✕ Jedini ulaz je giveaway ✕ Karta se ne kupuje ✕ Jedini ulaz je giveaway ✕ Karta se ne kupuje ✕ Jedini ulaz je giveaway ✕&nbsp;</span></div>
+    </section>
+  </div>
+</section>
+
+
+<section class="karta festival" id="festival" data-prelaz="krug">
+  <canvas class="poz" data-poz="festival" aria-hidden="true"></canvas>
+  <div class="unutra">
+    <div class="f-ekran f-e1">
+    <header class="f-hero">
+      <div class="f-hero-tekst">
+        <p class="f-k">Low Life · Knežev arsenal · Kragujevac</p>
+        <h2 class="f-naslov"><span>Lowlife festival</span>Runda <b>III</b></h2>
+        <p class="f-uvod">Treće izdanje stiže. Datum, line-up i karte objavljujemo prvo na <a class="f-ig" href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener" aria-label="Instagram @lowlifepartylife"><span>@lowlifepartylife</span><i aria-hidden="true">↗</i></a></p>
+        <div class="f-dugmad"><a class="dugme puno" href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener">Prati najave</a><span class="f-karte" id="f-karte">Karte preko Gigstix-a · uskoro</span></div>
+        <dl class="f-cinjenice"><div><dt>Prošli put</dt><dd>20. i 21. avgust 2026.</dd></div><div><dt>Gde</dt><dd>Knežev arsenal</dd></div><div><dt>Satnica</dt><dd>Od 20h do 5h</dd></div><div><dt>Bine</dt><dd>Main stage · Ispod nule</dd></div></dl>
+      </div>
+      <div class="f-filmovi fest-video">
+        <figure><video src="video/dan1.mp4" poster="img/dan1.jpg" muted loop playsinline preload="none" aria-label="Aftermovie 2026, prvi dan"></video><button type="button" class="zvuk" aria-label="Uključi zvuk, prvi dan">Uključi zvuk</button><figcaption>Dan 1<small>Aftermovie 2026</small></figcaption></figure>
+        <figure><video src="video/dan2.mp4" poster="img/dan2.jpg" muted loop playsinline preload="none" aria-label="Aftermovie 2026, drugi dan"></video><button type="button" class="zvuk" aria-label="Uključi zvuk, drugi dan">Uključi zvuk</button><figcaption>Dan 2<small>Aftermovie 2026</small></figcaption></figure>
+      </div>
+    </header>
+    <div class="f-imena" aria-label="Već su bili na našoj bini"><div class="f-imena-red" id="f-imena"></div></div>
+    </div>
+    <div class="f-ekran f-e2">
+    <section class="f-lineup" aria-labelledby="f-lineup-n">
+      <div class="f-lineup-gl"><h3 id="f-lineup-n">Line-up</h3>
+        <div class="f-tabovi" role="tablist" aria-label="Izdanja festivala"><button type="button" role="tab" data-god="2027">2027</button><button type="button" role="tab" data-god="2026" aria-selected="true">2026</button><button type="button" role="tab" data-god="2025">2025</button></div></div>
+      <div class="f-izdanje" data-god="2027" role="tabpanel" hidden>
+        <div class="f-god"><b>2027</b><div><h4>Treće izdanje</h4><p class="f-stat">Datum uskoro · Knežev arsenal</p></div></div>
+        <p class="f-opis">Imena objavljujemo jedno po jedno. Prvi saznaju oni koji prate <a href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener">@lowlifepartylife</a>.</p>
+        <ul class="f-karte-art f-uskoro"><li><span>?</span><b>Uskoro</b><small>Prati @lowlifepartylife</small></li><li><span>?</span><b>Uskoro</b><small>Prati @lowlifepartylife</small></li><li><span>?</span><b>Uskoro</b><small>Prati @lowlifepartylife</small></li><li><span>?</span><b>Uskoro</b><small>Prati @lowlifepartylife</small></li></ul>
+      </div>
+      <div class="f-izdanje" data-god="2026" role="tabpanel">
+        <div class="f-god"><b>2026</b><div><h4>Arsenal je bio premali</h4><p class="f-stat">20–21. avgust 2026 · 2 bine · 2 noći · preko 30 izvođača</p></div></div>
+        <p class="f-opis">Godinu dana posle prvog festivala. Na glavnoj bini Nikolija, Rasta i Đorđe, a drugu binu smo delili sa Ispod nule. Klikni na izvođača i pogledaj momente sa nastupa.</p>
+        <h4 class="bina-naslov">Main stage</h4>
+        <ul class="f-karte-art" id="lineup26"></ul>
+        <div class="f-jos"><p>Druga bina · <a href="https://www.instagram.com/ispodnule_official/" target="_blank" rel="noopener">Ispod nule</a> stage, underground scena.</p><button type="button" class="dugme in-svi" id="in-svi">Vidi sve sa druge bine</button><ul id="ispod-nule-top" hidden></ul></div>
+      </div>
+      <div class="f-izdanje" data-god="2025" role="tabpanel" hidden>
+        <div class="f-god"><b>2025</b><div><h4>Gde je počelo</h4><p class="f-stat">15–16. avgust 2025 · 25 izvođača · 2 noći</p></div></div>
+        <p class="f-opis">Prvi Low Life festival i prvi trap festival u Kragujevcu. Dve noći u Kneževom arsenalu. Izvođači sa ▶ imaju klip sa nastupa.</p>
+        <div id="fest25"></div>
+      </div>
+    </section>
+    </div>
+    <section class="f-ekran f-e3" aria-labelledby="f-mapa-n">
+      <div class="f-e-gl"><p class="f-k">Mapa i satnica</p><h3 id="f-mapa-n">Kako izgleda jedna noć</h3></div>
+      <div class="m3-red"><div class="m3-levo"><p class="m3-uputa">Pređi preko liste da vidiš gde je šta.</p><ul class="m3-lista" id="m3-lista"><li><button type="button" data-k="main">Main stage</button></li><li><button type="button" data-k="ispodnule">Ispod nule stage</button></li><li><button type="button" data-k="vip">VIP</button></li><li><button type="button" data-k="vip2">VIP 2</button></li><li><button type="button" data-k="sank">Šankovi</button></li><li><button type="button" data-k="top">TOP pivnica · hrana i pivo</button></li><li><button type="button" data-k="jameson">Jameson štand</button></li><li><button type="button" data-k="admiral">Admiral Bet štand</button></li><li><button type="button" data-k="domaja">Domaja štand</button></li><li><button type="button" data-k="anime">Anime store</button></li><li><button type="button" data-k="standovi">Štandovi</button></li><li><button type="button" data-k="berber">Berbernica t.brica_</button></li><li><button type="button" data-k="tokeni">Tokeni</button></li><li><button type="button" data-k="foto">Foto booth</button></li><li><button type="button" data-k="chill">Chill zona</button></li><li><button type="button" data-k="wc">WC</button></li><li><button type="button" data-k="ulaz">Ulaz</button></li></ul></div><figure class="mapa3d" id="mapa3d" data-maska="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIeCAAAAABmHDTdAAAOIklEQVR42u3dLXcbyRIG4Np7Fg8QNggWCA4wFhBeIGwQvCBYwDggOCDYwNggOCB4gXCAsMD8ggtkS5Y0+p4Zdc88D/BN7ORsrq33VFV3TysCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABIQVHk9i/+yw+NttIRERGlgMCedOSXEAGh1XjklhABoa10lDl2WQJCW+lY/y6jhPztR0hb8Vj+sjCDQHU6iohy+UFAkI6dbqp4m0RKLRbisT8HRamCIB0VXypf/0QmCfmfnyeNbJiXBxJQbm+NCAj9Uh7/ciEg2Dq/LEACgoQUAoKEZJ4QAeF2j4UUAkJvh/TiUGXJJiECQiM14lgHVRR5JERAuNkYkkNC7KTTTCzKqu3yoqINK1UQetpkdWA7REBoakjfTUjl7wotFr1rsZZPfWx0UMXuAlcZyZ99V0FotoYcuhErgxoiIDS7FVJERLGMx+4B3yL5c4sCQsOHeoviwFUNyT9caAahiSGk3G6dynfjyfYXUl7sVUFo7HGQ8u1XZVm+qyRZdVkCQoObhetBfZ2OIqvtEC0WTWVj7wLV1tVYSTdZAkKjNzYUp47yiSZEi8XNDirmsB2igtBMMMoLXvOli+NQRI4ccFRBkIqq6pHkpG4GIVq8EOvQ3zOkw5Ht90KLhS4ro8VeFYRbTx9JL/YKCKm8CXqSp7IEpPeGw1TeCT3FhJhB+h6PiIhZrafcr1rrTW2xVwWRj7ePUcPDUdfviBvSScxsFpFIQtJb7NViKSKaLAFJ00vEOJEmq76EvL62u5IQAblhOiIigYgMYzbck5DhucGpISGJvcmngNykZry8+9w40RoyvKSyXJ+QMpJKiIC0XjTGG/FIp8uaVYTmsoRcNYcISM9bqojxZkASSMhmRLYWfVtOSFnHWrGAZJuOKilN6hVbIrP217IERD4iwTGk2uzi1d6rnp4qbRT2Ixwvu/EYjxP7R84uTk8Dp7LKsrRRqHRsvpruE64gFzRZZXF5DXn7iyqIfNRySjyp87zbF5qU7T9XEm41yTsd45e3dazxy+rV8Os+zdpx9XxdFnn/FAWk/eKxGkB+vfvkbRIyjIbfpDD7hJhBGgrH9mbH2/7geLmZ/rLbS9ynGZBZ6wcXSzNIx5et9h8zWaak+pDir0jwpPtVR+GLXN7KVgVJpLN6f0DxJYoygRpyoIjM6jr8XmRcQcwgLS1abZ/AivFLxP1m2fh1H1lsjJw7h+Q8hghIK8Z7frPVVv33sUP5eBeLjBNiBmk+FuON6rHaRR/H+NfmfkgRHXwHz8zHEAFpsuUaL9PxsprLx/sOmbym479ECsdwWPd2iBaLqh3BQ49G3VdsHt+yyZrF8tnCGmtIkeRbGoRVrNsP6ev98kMHdn/tLvJ8vO2lDcNax/QiLtgOSWoVS0CaCsjmM1L7/sqv3RdO+zVkOKta9p3FrW46KW0UdnouH0eMxy8vCZ9ub/kYShH5HldUQeovI287guOX8fGLfX7F7WvIsPJx9Nmwpi6rLM4+c1Jqsfpwoc/LKZWjIiG3DcjlFzYcuZT6rIRosfp2FGuf+7jfet3MX6ILu+gVa7xlfl2WgDQ4joxPTMhmPOanPoiYT0Iy3g6xD9LC2ZLTzd9tMd4wELNhzTsiyXRMZpBEpvTz/LeRjhQuOhnuvY70sjOL64AUrv3hooDM07oKaFhvp1W8rWVlFhAzSAo+foyIu+jku4bU9gZtAsI1q2GR0yFfAeHMGpJeCWng7HuGCRGQhBIy7tT/o7u7uz21o8zobkVDerqP7Oacl7vYXZgryjjl0EmpguTvz58/0eQeyrgjtePu7C6r9C63XYhHRPxpLB4v43HOCdnorO7OO0NSljYKs0/H6lcfGthiXB//fckyJHd7DwccvwqotJPeoXQ0kpDXSxlvcdykmXRsJ2T/WxiWVrE60lq1NquPc26tzr3GoXRYsVvFY/mpD74tB4vH8kvzjVOLZeWt1oUKkrsPp4XmqKentN+usP7icXwpqyyd5u1kCblgDHmKiMmxy7Q6Uz2qBvWdBwzL9WcEpGsBOS8hb8Vj0ove6rSlrDLtM4wC0loFed9aTfqUjgMJWa9lCUjPK8jW5DHpVTz2B2SVkNIqVk8G9xPSET1LR+y/9z31DksFOaeCfLhop7A6HZNs75KbnZ+Oeex5A8OULhkVkAY6rQ+XV49JrjctllenIzwP0rdJ5AKZtV3rN0Q478qqed75EJDmT59Mck7I8DUdw4sudZvnHg9D+vUz+uXnTZ4mGaRjWHFB1mnnQuad+BmrIJfH49RkTDLtsoYRs+pL3ovjPdW8G/lQQRpe4F0mJNtl3mFcdUGkCtLPZHxYFo/Tn7uddO27UByax+cdyocKclFC/qwqyIdTE/LU3/fPEZAeOnU0f3qdxZ/ySszwwsvf5gJCXLLXMdk5q5jwYDK85HLE+V0X82EGuarZOmdUn2wHJ93BZHbRXD7v5A9ZQJpcyprsBGEy6eR3Yj7v6s/YWawW+qzJxsbg+pnCdHcKjzRZs7tuDx5mkC3fI+Jz02PIbreVcJN1JCHzu16kQ4u1zsfyQyv5yMHstK3A+dwyby/SERHx/XO00Gdlk5Dh4fR0dNFKQPakoymTjTLy1IURfdaP3kqLFfH9e7tpOeHSn+SbrNmsX6+R7gXk69eLy8f3hsPxlNVMMhOP6OIy79eILxc3WE2NIU+TSH13ME5a6+1dQDrZYn2N1GaSzmwPDh1W7ERCviT4j5rkPJevgjE0g/S7hrA9dMxms1VrNZv1rYbYB2lhAsk1HMN3U8cshrPl1Sb9qiF/97u1+vxu6hCPIyN5Lx+h+qtjndWX1+7qy5lzuXScMaLPzCAZO7+IxOfP8nFORRkKSM7h+GL0kBABqTMhSEivlnklJMWHcgVEQnoSjf6dyApH3sFxdxAQAAAAAAAAACAF//oWhEduOZCOb63/Zz/Fb997AcmmeHxrOR0RISECklFrJSECwqHJ41v7AZEQAckoIt9aHDxeAyIh4XkQ3tLx6dM6GZuVBAGx2Huo10JAJEQiBERCzk2IwAiIhEiIgHBOQn5LiIBkWUL+lRABIfbvfEiIgHBmaCREQKShcb9/W/wVEAk5FJH32+oHA4OA9DEhCIiEnFZCtscQBGTXtNY/lgEJEZAGPHZyDJEQAamtrkw7mZCQEAE5Px7TtzhMp63XkG/fbtl0ISCn1Ybp64dpuzWklXhIhIBcM19MH6sLRuM15NvF8Rhd32RJTXgmvapSPG6VjcfNOvK49w8nZBQRP1e//BmnH3gXCxXkquLyuNFaPSa63PvzNSSj0fLjdYdOEJCz1nMfp9PVTPKY7obIaB2MkdemFqvdIf4xxS5rtO6mRrsl5aQuSyFp0t++BbcfPn5WVYzRCRH5/Uk6tFhn7X5M93Zdj8mOHifOHFZ7tVh17IY8nrfqlcLq1dH8oILUNZ0/ZvEvHa3G8Z91bo4gIBeeR5xOU02K16AWyypW9b7g6OQZBRUk+rh+RVjmvWGtaOcM1iV+js5Y40IF6cyTU2eu7yIg7Qdg+u5k+3Q6naa8A4Ih/Rbne1ed1jTdpd+REKkgGVzmoIbQvwoS0xz2DEciFFaxejyJ17OWhRYLVJC++yeezSgCwr54bEdkJB1aLN7lY/0/R4uHfKggPYzHaX2WcAhIX+MREfHPs3SEfRD25CMi3orISDoEhKqxozIh4iEg4rEZkZF0mEHqsxh0dFNEOsIybw35iEV+3+DnYwtWP63parHqCkjEoDtd1rNXn4DUmohFdCkh8iEg18djIxGLyDUh+1Z6H+KHl6CAXJGOjUTsJCa7hDy/JeU5Ih4iQkDCKlada1eDRabf5+eNIvK8TAdhFavearIYRCzyDMnzauh4Lh4eIuKH8iEgtkI2x45/IuJ52VvJh4A0VU7y7bMiiuJB8TCDNOV1Bsm1jqzmcvlQQRpKSKarWBERr5MHKkijNWTZZA26VDwexEZA+txlPVz8RQTkUAy64dCWoHiYQS4dNg5/Ja8E/TiQD/2VCnJVDRlsfWawiBgssmqyfigeAtJQQga7VWWwfDIk6+enHgRFi1VDSAaDigMneXZZVnxVkMbGkMVudRkscq0hy5n9QeUQkKj7sOLWdkiGCZEOAWkmHoMuLAU/mDoEpJHiMahIxyLfuRwBaSAdGwdMOrWViIBcPasvurzZjoCcWT0GB9ORYUJ0WALS1Fye83UN0iEgTY8eg7zj8SAfAtJgazWo+r3aQf8Csq+1yv9oCQJSezxWg8eg6+lwKEtA4tzzV4vDxUQ86GFANsfywWLQlXT8eJAOAal5Q3C7t9qc0xcdqCXSES6vvmwSGRyeTAarj4MclrF+VC5miYeAXPuWBxXLWoPNaX2Q6XKvdAjItW+ZU73oO8g0HxsJEQ8BuW6f8NBxk0We+VgnRDwM6fUN6geXsTJ85FY6BOT6NmtQdRbLshVWsd4Csthc1V1UbBl2c9sQFeSMXmshCAjIiYMICEjs2T8HAYlQPBCQ6y54d1kDAnKodkgI0eNlXh0YKkizNQb6TZMFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMD/Aa9EXvr2F2v1AAAAAElFTkSuQmCC" data-idx="main:1,vip:2,sank:3,wc:4,top:5,vip2:6,ispodnule:7,tokeni:8,chill:9,foto:10,berber:11,admiral:12,standovi:13,domaja:14,anime:15,jameson:16,ulaz:17"><img src="img/fest26/mapa3d.webp" width="1600" height="1084" alt="3D mapa Low Life festivala 2026 u Kneževom arsenalu: Main stage, Ispod nule stage, šankovi, VIP, štandovi i ulaz" loading="lazy"><canvas class="m3-sjaj" aria-hidden="true"></canvas><ul class="m3-oz" aria-hidden="true"><li data-k="main" class="g" style="--x:79.27%;--y:35.96%"><span>Main stage</span></li><li data-k="vip" class="r" style="--x:73.36%;--y:47.75%"><span>VIP</span></li><li data-k="wc" class="g" style="--x:55.9%;--y:58.91%"><span>WC</span></li><li data-k="top" class="r" style="--x:49.58%;--y:62.64%"><span>TOP pivnica</span></li><li data-k="vip2" class="l" style="--x:45.67%;--y:65.82%"><span>VIP 2</span></li><li data-k="ispodnule" class="d" style="--x:46.61%;--y:68.72%"><span>Ispod nule stage</span></li><li data-k="tokeni" class="r" style="--x:41.44%;--y:58.38%"><span>Tokeni</span></li><li data-k="chill" class="l" style="--x:27.46%;--y:61.25%"><span>Chill zona</span></li><li data-k="foto" class="l" style="--x:26.26%;--y:52.73%"><span>Foto booth</span></li><li data-k="berber" class="d" style="--x:32.68%;--y:51.84%"><span>t.brica_</span></li><li data-k="admiral" class="r" style="--x:45.88%;--y:48.38%"><span>Admiral Bet</span></li><li data-k="standovi" class="l" style="--x:43.93%;--y:42.07%"><span>Štandovi</span></li><li data-k="domaja" class="g" style="--x:48.51%;--y:41.95%"><span>Domaja</span></li><li data-k="anime" class="r" style="--x:49.43%;--y:43.53%"><span>Anime store</span></li><li data-k="jameson" class="l" style="--x:38.63%;--y:47.1%"><span>Jameson</span></li><li data-k="ulaz" class="d" style="--x:22.65%;--y:68.41%"><span>Ulaz</span></li><li data-k="sank" class="d" style="--x:68.74%;--y:49.85%"><span>Šank</span></li><li data-k="sank" class="g" style="--x:66.21%;--y:41.45%"><span>Šank</span></li></ul></figure></div><ol class="sat" id="fest-sat"></ol>
+    </section>
+    <section class="f-ekran f-e4" aria-labelledby="f-kom-n">
+      <div class="f-e-gl"><p class="f-k">Komentari</p><h3 id="f-kom-n">Šta kažu ljudi koji su bili</h3></div>
+      <ul class="f-komentari" id="komentari"></ul>
+      <ul class="traka26" id="traka26"></ul>
+    </section>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="karta podrum" id="podrum" data-prelaz="lift">
+  <canvas class="poz" data-poz="podrum" aria-hidden="true"></canvas>
+  <div class="unutra">
+    <div class="podrum-silazak" aria-hidden="true"></div>
+    <div class="podrum-sadrzaj">
+      <p class="podrum-kicker"><i></i>REC · zaključano · 18+</p>
+      <h2 class="podrum-naslov">Ovo smo isekli. Ti možeš da vidiš.</h2>
+      <p class="podrum-rec">Svaka žurka ima dve verzije. Jednu puštamo na YouTube. Druga ide ovde: ceo snimak bez reza, scene zbog kojih bi nam ugasili kanal i sve što se desi kad svi misle da je kamera ugašena.</p>
+      <ul class="podrum-mamci" id="podrum-mamci"></ul>
+      <p class="podrum-18"><b>18+</b><span>The Vault je necenzurisan sadržaj samo za punoletne. Pre ulaska te pitamo za godine, a na Patreonu se potvrđuje nalogom.</span></p>
+      <a class="dugme puno" href="https://www.patreon.com/" id="patreon-dugme"></a>
+      <p class="sitno">Otkažeš kad hoćeš. Samo za punoletne.</p>
+      <h3 class="podrum-pod">Zaključano ovog meseca</h3>
+      <ul class="trezor" id="trezor"></ul>
+      <p class="podrum-kraj">Mislio si da si video sve sa žurke? Video si ono što smeš.</p>
+      <p class="sitno">Svi u kadru su dali pristanak. Bez cenzure, nikad preko zakona.</p>
+    </div>
+  </div>
+  
+</section>
+
+
+
+
+
+
+<section class="karta kraj" id="kraj" data-prelaz="pad">
+  <div class="unutra">
+    <header class="kraj-glava">
+      <div><p class="kraj-k">Kraj · Low Life</p>
+        <h2>Ostatak gledaš na <span>svoju odgovornost.</span></h2></div>
+      <div class="kraj-znak" aria-hidden="true">
+        <svg viewBox="-20 -20 450 572"><defs><filter id="kz1" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter><filter id="kz2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+          <g fill="none" stroke-linejoin="round"><use href="#word" width="410" height="532" class="cev" stroke="rgba(120,80,160,.35)" stroke-width="5"/><g class="svetlo"><use href="#word" width="410" height="532" stroke="#8a4fd0" stroke-width="22" filter="url(#kz1)"/><use href="#word" width="410" height="532" stroke="#b98be0" stroke-width="10" filter="url(#kz2)"/><use href="#word" width="410" height="532" stroke="#f6eaff" stroke-width="3.5"/></g></g></svg>
+        <p>Kragujevac</p>
+      </div>
+    </header>
+    <nav class="kraj-indeks" aria-label="Gde nas pratiš">
+      <a href="https://www.youtube.com/@lowlifelabel" target="_blank" rel="noopener"><span class="br">01</span><b>YouTube</b><span class="opis"><strong>@lowlifelabel</strong>Muzika, spotovi i duži formati</span><i aria-hidden="true">↗</i></a>
+      <a href="https://www.instagram.com/lowlifepartylife/" target="_blank" rel="noopener"><span class="br">02</span><b>Instagram<em>Low Life</em></b><span class="opis"><strong>@lowlifepartylife</strong>Žurke i festival</span><i aria-hidden="true">↗</i></a>
+      <a href="https://www.instagram.com/lowlife.label/" target="_blank" rel="noopener"><span class="br">03</span><b>Instagram<em>Label</em></b><span class="opis"><strong>@lowlife.label</strong>Artisti i izdanja</span><i aria-hidden="true">↗</i></a>
+      <a href="https://www.tiktok.com/@lowlifemusicfestival" target="_blank" rel="noopener"><span class="br">04</span><b>TikTok</b><span class="opis"><strong>@lowlifemusicfestival</strong>Kratki klipovi sa festivala</span><i aria-hidden="true">↗</i></a>
+      <a href="#podrum"><span class="br">05</span><b>Patreon</b><span class="opis"><strong>The Vault</strong>Necenzurisani snimci, samo 18+</span><i aria-hidden="true">↗</i></a>
+      <a href="mailto:contact@lowlife.rs"><span class="br">06</span><b>Mejl</b><span class="opis"><strong>contact@lowlife.rs</strong>Nastupi i saradnje</span><i aria-hidden="true">↗</i></a>
+    </nav>
+    <div class="kraj-traka" aria-hidden="true"><img src="img/galerija/g07.jpg" alt="" loading="lazy"><img src="img/galerija/g04.jpg" alt="" loading="lazy"><img src="img/galerija/g08.jpg" alt="" loading="lazy"><img src="img/galerija/g12.jpg" alt="" loading="lazy"><img src="img/galerija/g18.jpg" alt="" loading="lazy"><img src="img/galerija/g09.jpg" alt="" loading="lazy"></div>
+    <div class="kraj-faq"><div><h3>Pitaju nas stalno</h3><p class="kraj-k" id="pitanja-broj">Klikni za odgovor</p></div><div class="pitanja" id="pitanja"></div></div>
+    <div class="partneri"><div><h3>Partneri</h3><p>Želiš da tvoj brend bude deo sledećeg Low Life festivala? Piši na <a href="mailto:contact@lowlife.rs?subject=Partnerstvo">contact@lowlife.rs</a>.</p></div>
+      <ul aria-label="Mesta za partnere"><li></li><li></li><li></li><li></li><li></li><li></li></ul></div>
+    <footer class="kraj-dno"><p class="kraj-k">Low Life · Žurke · Festival · Label</p></footer>
+  </div>
+</section>
+
+</main></div>
+<div id="staza" aria-hidden="true"></div>
+
+<div class="vrh">
+  <button type="button" class="jezik-cip" id="jezik-cip" aria-label="English version" lang="en"><b>SR</b><i>/</i><span>EN</span></button>
+
+
+
+</div>
+
+<nav class="dok" id="dok" aria-label="Glavni meni">
+  <a href="#pocetak" class="dok-logo" aria-label="Low Life, početak"><svg aria-hidden="true"><use href="#mark"/></svg><span>Low Life</span></a>
+  <button type="button" class="dok-meni" id="dok-meni" aria-expanded="false" aria-controls="dok-linkovi">Meni</button>
+  <div class="dok-linkovi" id="dok-linkovi">
+    <a href="#label">Label</a>
+    <a href="#zurke">Žurke</a>
+    <a href="#festival">Festival</a>
+
+
+    <a href="#podrum" class="dok-podrum">The Vault</a>
+
+
+  </div>
+</nav>
+
+<dialog id="d-proizvod" class="d-proizvod" aria-label="Proizvod"></dialog>
+<dialog id="d-korpa" class="d-korpa" aria-label="Korpa"></dialog>
+<dialog id="d-soba" class="d-soba" aria-label="Soba"></dialog>
+<dialog id="d-izvodjac" class="d-izvodjac" aria-label="Izvođač"></dialog>
+<dialog id="d-ulaz" class="d-ulaz" aria-labelledby="ulaz-naslov">
+  <button type="button" class="zatvori" aria-label="Zatvori">×</button>
+  <h2 id="ulaz-naslov">Uđi u Low Life</h2>
+  <p class="ulaz-pod">Ceo sajt možeš da gledaš i bez profila. Profil ti treba samo ako hoćeš da skupljaš XP.</p>
+  <div class="ulaz-dve">
+    <form class="ulaz-profil" id="ulaz-forma">
+      <h3>Sa profilom</h3>
+      <ul><li>XP i nivoi se pamte</li><li>Popust na merch se računa sam</li><li>Šalješ slike u Fan kameru</li><li>Ulaziš na tablu svih vremena</li><li>Mejl kad pređeš nivo i kad krene nova žurka</li></ul>
+      <label for="ulaz-mejl">Mejl</label>
+      <input id="ulaz-mejl" type="email" required autocomplete="email" placeholder="ti@primer.com">
+      <button class="dugme puno">Pošalji mi link za ulaz</button>
+      <p class="sitno">Bez šifre: stiže ti link na mejl, klikneš i unutra si.</p>
+      <div class="ulaz-ili"><span>ili</span></div>
+      <button type="button" class="dugme ulaz-drugo" data-preko="Google">Nastavi preko Google-a</button>
+      <button type="button" class="dugme ulaz-drugo" data-preko="Apple">Nastavi preko Apple-a</button>
+    </form>
+    <div class="ulaz-gost">
+      <h3>Samo gledam</h3>
+      <ul><li>Vidiš ceo sajt i sve klipove</li><li>Kupuješ merch bez popusta</li><li>XP se ne čuva</li></ul>
+      <button type="button" class="dugme" id="ulaz-gost">Uđi kao posetilac</button>
+    </div>
+  </div>
+  <details class="ulaz-zasto"><summary>Zašto tražimo profil?</summary>
+    <p>XP vredi samo ako je pošten. Profil je vezan za jedan mejl i tvoje karte, pa niko ne može da skuplja tuđe poene, da pravi lažne profile ili da dođe do vrha preko noći. Podatke ne prodajemo i ne delimo. Mejl koristimo samo za ulaz, za poruku kad pređeš nivo i za najave žurki, a najave možeš da isključiš.</p>
+  </details>
+  <p class="sitno" id="ulaz-demo">Proba: prijava ostaje samo na ovom uređaju. Kad povežemo server, link stvarno stiže na mejl.</p>
+</dialog>
+<dialog id="d-godine" class="d-godine" aria-labelledby="god-naslov">
+  <h2 id="god-naslov"><span aria-hidden="true">18+</span>Imaš li osamnaest?</h2>
+  <p>Iza ovoga je The Vault. Ako lažeš, lažeš sebe i svoju mamu.</p>
+  <button type="button" class="dugme puno" id="god-da">Imam 18</button>
+  <button type="button" class="dugme" id="god-ne">Nemam još</button>
+</dialog>
+<dialog id="d-tajna" class="d-tajna" aria-labelledby="tajna-naslov">
+  <button type="button" class="zatvori" aria-label="Zatvori">×</button>
+  <p class="nadnaslov">Giveaway event</p>
+  <h2 id="tajna-naslov">Želiš da vidiš kako je bilo na prošlom giveaway eventu?</h2>
+  <p>Karte nisu postojale. Ušli su samo oni koji su dobili na giveaway-u.</p>
+  <div class="tajna-video" id="tajna-video"></div>
+  <a class="dugme puno" id="tajna-yt" href="https://www.youtube.com/@lowlifelabel" target="_blank" rel="noopener">Pogledaj ceo snimak na YouTube-u</a>
+</dialog>
+<dialog id="d-momenti" class="d-momenti" aria-labelledby="mom-naslov">
+  <button type="button" class="zatvori" aria-label="Zatvori">×</button>
+  <div class="mom-glavno" id="mom-glavno"></div>
+  <div class="mom-strana">
+    <p class="nadnaslov">Festival 2026 · main stage</p>
+    <h2 id="mom-naslov"></h2>
+    <ul class="mom-slicice" id="mom-slicice"></ul>
+    <div class="mom-strelice"><button type="button" class="dugme" id="mom-pre" aria-label="Prethodni moment">←</button><span id="mom-broj"></span><button type="button" class="dugme" id="mom-posle" aria-label="Sledeći moment">→</button></div>
   </div>
 </dialog>
+<dialog id="d-in" class="d-in" aria-labelledby="in-naslov">
+  <button type="button" class="zatvori" aria-label="Zatvori">×</button>
+  <p class="nadnaslov">Festival 2026 · u saradnji sa Ispod nule</p>
+  <h2 id="in-naslov">Ispod nule stage, svi izvođači</h2>
+  <div id="ispod-nule"></div>
+</dialog>
+<dialog id="d-klip" class="d-klip" aria-labelledby="klip-naslov">
+  <button type="button" class="zatvori" aria-label="Zatvori">×</button>
+  <div class="klip-slika" id="klip-slika"></div>
+  <div class="klip-tekst">
+    <p class="nadnaslov" id="klip-meta"></p>
+    <h2 id="klip-naslov"></h2>
+    <p id="klip-opis"></p>
+    <button type="button" class="dugme puno" id="klip-ulaz">Otključaj u Afterhours-u</button>
+    <p class="sitno">Samo za punoletne.</p>
+  </div>
+</dialog>
+<div class="javi" id="javi" role="status"></div>
 
-
-<script>window.JAVNO = 1;</script>
+<script>window.JAVNO = 1; window.KOM_STARA = 1; window.KONACNO = 1;</script>
 <script src="podaci.js"></script>
-<script src="v2-en.js"></script>
-<script src="v2.js"></script>
+<script src="okret.js"></script>
+<script src="pozadine.js"></script>
+<script src="main.js"></script>
+<script src="dorada/nav.js"></script><script src="dorada/glatko.js"></script><script src="dorada/label.js"></script><script src="dorada/festival.js"></script><script src="dorada/vault.js"></script><script src="dorada/kursor.js"></script>
+<script src="en.js"></script>
+<script src="jezik.js"></script>
+
 </body>
 </html>

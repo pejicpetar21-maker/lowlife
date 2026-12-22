@@ -35,7 +35,7 @@ a: "A",
 b: "B",
 c: "C"
 },
-d: "a"
+d: "b"
 }, {
 k: "mapa",
 ime: "Festival · mapa",
@@ -44,7 +44,7 @@ a: "A",
 b: "B",
 c: "C"
 },
-d: "a"
+d: "b"
 }, {
 k: "vault",
 ime: "The Vault",
@@ -61,8 +61,9 @@ try {
 sacuvano = JSON.parse(localStorage.getItem("primeri") || "{}");
 } catch {}
 const ime = k => "p" + k[0].toUpperCase() + k.slice(1);
+const KON = !!window.KONACNO;
 for (const t of TEME) {
-const v = q.get(t.k) || sacuvano[t.k] || t.d || "a";
+const v = !KON && (q.get(t.k) || sacuvano[t.k]) || t.d || "a";
 h.dataset[ime(t.k)] = t.o[v] ? v : t.d || "a";
 }
 window.PRIMERI_IZBOR = () => TEME.map(t => t.k + "=" + h.dataset[ime(t.k)]).join("&");
@@ -83,6 +84,7 @@ v: v
 }));
 };
 window.PRIMER_POSTAVI = postavi;
+if (KON) return;
 const css = `\n.pr-dugme { position: fixed; z-index: 9000; left: 14px; bottom: 14px; height: 48px; padding: 0 18px; border: 0; border-radius: 99px; background: #c6ff3c; color: #10140a; font: 700 14px/1 "Chakra Petch", sans-serif; letter-spacing: .04em; box-shadow: 0 8px 24px rgb(0 0 0 / .45); cursor: pointer; }\n.pr-panel { position: fixed; z-index: 9005; left: 14px; bottom: 72px; width: min(340px, calc(100vw - 28px)); max-height: calc(100vh - 100px); overflow: auto; padding: 14px; border-radius: 16px; background: #10140a; color: #f2ffd6; box-shadow: 0 16px 40px rgb(0 0 0 / .55); font: 500 13px/1.35 Onest, sans-serif; display: none; }\n.pr-panel.otv { display: block; }\n.pr-panel h4 { margin: 0 0 10px; font: 700 11px/1 "Chakra Petch", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #c6ff3c; }\n.pr-red { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-top: 1px solid rgb(255 255 255 / .1); }\n.pr-red button.ime { all: unset; cursor: pointer; flex: 1; }\n.pr-red button.ime:hover { color: #c6ff3c; }\n.pr-red .op { display: flex; gap: 4px; }\n.pr-red .op button { width: 32px; height: 32px; border-radius: 8px; border: 1.5px solid rgb(255 255 255 / .25); background: transparent; color: inherit; font: 700 13px/1 "Chakra Petch", sans-serif; cursor: pointer; }\n.pr-red .op button.on { background: #c6ff3c; border-color: #c6ff3c; color: #10140a; }\n.pr-panel p.sitno { margin: 10px 0 0; opacity: .6; font-size: 11px; }\n@media (max-width: 700px) { .pr-dugme { left: 10px; bottom: 10px; height: 44px; padding: 0 15px; font-size: 13px; } .pr-panel { left: 10px; bottom: 62px; } }`;
 document.head.append(Object.assign(document.createElement("style"), {
 textContent: css

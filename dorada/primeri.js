@@ -35,7 +35,7 @@ a: "A",
 b: "B",
 c: "C"
 },
-d: "b"
+d: "c"
 }, {
 k: "mapa",
 ime: "Festival · mapa",

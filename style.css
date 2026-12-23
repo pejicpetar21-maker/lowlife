@@ -1516,3 +1516,8 @@ html:not([data-karta=shop]) .korpa-cip { display: none; }
   .m3-oz li:not(.on) span { display: none; }
   .m3-oz li.on span { font-size: .66rem; padding: 5px 8px 4px; }
 }
+
+.f25 li.glavni { grid-column: auto !important; grid-row: auto !important; aspect-ratio: 4/5 !important; }
+.f25 li.glavni b { font-size: clamp(.95rem, 1.3vw, 1.25rem); }
+
+.mom-slicice { padding: 4px; }

@@ -512,15 +512,13 @@ polaroid("v5", .9, .78, 84, -.1);
 slap("@lowlifepartylife", .3, .93, .05, LJ);
 }
 const tm = x.createRadialGradient(w / 2, h * .5, 0, w / 2, h * .5, Math.max(w, h) * .62);
-tm.addColorStop(0, `rgba(6,2,12,${tel ? .8 : .76})`);
-tm.addColorStop(.5, "rgba(6,2,12,.5)");
-tm.addColorStop(1, "rgba(6,2,12,.08)");
+tm.addColorStop(0, `rgba(6,2,12,${tel ? .86 : .86})`);
+tm.addColorStop(.5, "rgba(6,2,12,.66)");
+tm.addColorStop(1, "rgba(6,2,12,.22)");
 x.fillStyle = tm;
 x.fillRect(0, 0, w, h);
-if (tel) {
-x.fillStyle = "rgba(6,2,12,.25)";
+x.fillStyle = `rgba(6,2,12,${tel ? .3 : .22})`;
 x.fillRect(0, 0, w, h);
-}
 x.globalCompositeOperation = "screen";
 for (const [gx, gy, gr, boja] of [ [ .06, .1, .55, "rgba(140,60,255,.38)" ], [ .97, .88, .5, "rgba(255,45,140,.24)" ], [ .5, 1.08, .42, "rgba(57,255,122,.13)" ], [ .98, .05, .3, "rgba(62,197,255,.14)" ] ]) {
 const R = Math.max(w, h) * gr, g = x.createRadialGradient(gx * w, gy * h, 0, gx * w, gy * h, R);
@@ -531,7 +529,7 @@ x.fillRect(0, 0, w, h);
 }
 x.globalCompositeOperation = "source-over";
 }
-s.natpisi = [ [ "ne snimaj", DAF, S(.1), "puno", tel ? .7 : .84, tel ? .72 : .82, -.06, 1, N, "#d8ffe4" ], [ "trap room", '"Tilt Neon", sans-serif', S(.055), "cev", tel ? .3 : .13, tel ? .3 : .79, .04, 0, "#ff3d9a", "#ffe0f0" ] ].map(([t, f, v, mod, px, py, rot, krc, nb, jz], i) => ({
+s.natpisi = [ [ "trap room", '"Tilt Neon", sans-serif', S(.055), "cev", tel ? .3 : .13, tel ? .3 : .79, .04, 0, "#ff3d9a", "#ffe0f0" ] ].map(([t, f, v, mod, px, py, rot, krc, nb, jz], i) => ({
 c: znak(t, f, v, mod, nb, jz),
 x: px * w,
 y: py * h,

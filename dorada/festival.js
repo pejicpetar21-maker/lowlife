@@ -52,7 +52,6 @@ const dug = x => lista.querySelector(`button[data-k="${x}"]`);
 const leg = document.createElement("div");
 leg.className = "f3-leg";
 leg.innerHTML = GRUPE.map(([ime, ks]) => `<div class="f3-gr"><h5>${ime}</h5><div>${ks.filter(dug).map(x => `<button type="button" data-k="${x}">${dug(x).textContent}</button>`).join("")}</div></div>`).join("");
-info.insertAdjacentHTML("beforeend", '<div class="f3-uzrast"><b>14+</b><p><strong>Uzrast.</strong> Na festival se ulazi sa najmanje 14 godina. Od 14 do 18 samo uz roditelja ili staratelja, koji takođe kupuje kartu.</p></div>');
 info.append(leg);
 novi.append(info, red);
 e3.prepend(novi);
